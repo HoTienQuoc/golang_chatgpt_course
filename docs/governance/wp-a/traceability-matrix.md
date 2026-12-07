@@ -115,7 +115,15 @@ When source artifacts become available, each row must include:
 
 Do not fabricate clause IDs or exact text from summary paragraphs.
 
-## 7. Reconstructed contract drafts\n\nTwo new working drafts were created from available summaries, explicitly labeled `RECONSTRUCTED_DRAFT`:\n- [IC-03 — Canonical Content & Digest Contract](IC-03-canonical-content-digest.md)\n- [IC-04 — Cryptographic Trust & Authority Contract](IC-04-cryptographic-trust-authority.md)\n\nThese drafts improve standalone specification coverage but do not recover historical source text, resolve governance decisions, or establish approval. Their candidate acceptance criteria are new draft identifiers, not replacements for legacy criteria.\n\n## 8. IC-03 / IC-04 cross-contract audit
+## 7. Reconstructed contract drafts
+
+Two new working drafts were created from available summaries, explicitly labeled `RECONSTRUCTED_DRAFT`:
+- [IC-03 — Canonical Content & Digest Contract](IC-03-canonical-content-digest.md)
+- [IC-04 — Cryptographic Trust & Authority Contract](IC-04-cryptographic-trust-authority.md)
+
+These drafts improve standalone specification coverage but do not recover historical source text, resolve governance decisions, or establish approval. Their candidate acceptance criteria are new draft identifiers, not replacements for legacy criteria.
+
+## 8. IC-03 / IC-04 cross-contract audit
 
 [IC-03 / IC-04 Cross-Contract Consistency Audit](IC-03-IC-04-cross-contract-audit.md) records 12 temporary findings covering digest-algorithm ownership, byte framing, signature-to-digest binding, profile taxonomy, temporal policy, evidence appraisal boundaries, identity references, operation recovery, migration lineage, outcome ownership, verifier provenance, and source traceability. The audit is a reconstructed design review only; it is not independent review or approval. No finding is closed.
 
