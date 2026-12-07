@@ -334,7 +334,8 @@ Every repository update should report exact paths, commit identifiers, validatio
 Two supporting registers are maintained separately so that the main archive remains a navigable summary:
 
 - [Source Artifact Register](source-register.md) — inventories available summaries, missing authoritative sources, historical ID families, source-state semantics, and recovery criteria.
-- [Contract-Level Traceability Matrix](traceability-matrix.md) — maps IC-01–IC-10 at contract level to candidate decisions, verification focus, evidence needs, and unresolved gaps.\n- [IC-03 / IC-04 Cross-Contract Consistency Audit](IC-03-IC-04-cross-contract-audit.md) — records 12 temporary interface/ownership findings; design review only, not independent assurance.
+- [Contract-Level Traceability Matrix](traceability-matrix.md) — maps IC-01–IC-10 at contract level to candidate decisions, verification focus, evidence needs, and unresolved gaps.
+- [IC-03 / IC-04 Cross-Contract Consistency Audit](IC-03-IC-04-cross-contract-audit.md) — records 12 temporary interface/ownership findings; design review only, not independent assurance.
 
 The new registers are **draft working artifacts**. The contract-level matrix is not clause-level traceability. No row is considered source-verified unless exact source records and provenance are attached. The source register's repository inspection also corrects an earlier wording error: the repository was not empty; `go.mod` and `main.go` already existed, while the governance documentation area had not yet been populated.
 
