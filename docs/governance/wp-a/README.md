@@ -291,7 +291,7 @@ Do not reconstruct historical content and label it original.
 |---|---|
 | WP-A Parts 1–10 analysis | Conversation summaries available |
 | D-01–D-15 | Recommendations; specific approval not established |
-| IC-01–IC-10 | Partial candidate specifications; IC-03/04 incomplete |
+| IC-01–IC-10 | Partial candidate specifications; reconstructed IC-03/04 drafts v0.1 exist but are not approved or validated |
 | IC-R2-001–008 | Candidate design summaries |
 | CONS-DEC-01–12 | Analysis summarized; not canonicalized |
 | Contract-level traceability inventory | Drafted in conversation |
