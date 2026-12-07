@@ -1,0 +1,329 @@
+# WP-A — Workstream Archive and Current Governance State
+
+> Status: **OPEN**. This document is a faithful working archive of the WP-A design work captured in the ChatGPT project conversation. It is not a claim that the proposed architecture has been formally approved, implemented, tested, or independently reviewed.
+
+- Repository: `HoTienQuoc/golang_chatgpt_course`
+- Recorded: 2026-12-07
+- Workstream: WP-A — Identity, Revision, Content & Digest Contract Closure Review
+- Related review: WP-A-R2 — Integrated Contract Consistency & Conflict Audit
+- Current continuation: WP-A-R2-R3 — Traceability Gap Resolution
+- Persistence: initial GitHub documentation bootstrap; earlier conversation work had not previously been committed.
+
+## 1. Status semantics and authority
+
+Use these distinctions throughout this archive:
+
+| Status | Meaning |
+|---|---|
+| Draft / Candidate | Proposed design, not approved |
+| Proposed | Recommendation awaiting explicit governance approval |
+| Approved | Explicit user approval of the specific decision or artifact |
+| Implemented | Change exists in the implementation |
+| Tested | A test was actually executed and evidence recorded |
+| Independently reviewed | A reviewer independent of the author assessed the stated scope |
+| Blocked | Required source, authority, or evidence is missing |
+| Closed | Closure authority accepted the complete closure evidence |
+
+The user's approval of the autonomous documentation workflow authorizes repository maintenance and commits when safe. It does **not** automatically approve every candidate contract, recommendation, unresolved decision, schema, or architectural choice described below.
+
+No independent review, implementation, schema validation, formal model checking, or test execution is claimed in this archive.
+
+## 2. Workstream scope
+
+WP-A covers identity, revision, content, digest, references, cryptographic trust, evidence, temporal policy, recovery, migration, assurance, risk acceptance, and closure contracts.
+
+The work was developed in ten parts:
+
+1. Identity, revision, content, digest, and reference foundations.
+2. Canonicalization, digest semantics, and golden-vector requirements.
+3. Identity/revision allocation, immutable content, reference integrity, and version-bound evidence.
+4. Integrated consistency, migration scenarios, and acceptance-test design.
+5. Identity/digest security assurance, trust boundaries, authenticity, tamper evidence, and historical integrity.
+6. Cryptographic profile selection, algorithm agility, key rotation, and long-term verification.
+7. Integrated cryptographic lifecycle, policy state machine, migration decision matrix, and long-term evidence.
+8. Formal invariants, temporal logic, adversarial tests, and failure-recovery assurance.
+9. Independent verification architecture, reproducible evidence, cross-implementation conformance, and assurance boundaries.
+10. Integrated assurance case, evidence graph, risk-based acceptance, and closure readiness.
+
+These parts are design analyses. Their existence does not establish implementation or verification.
+
+## 3. Decision candidates D-01–D-15
+
+The following are recommendations recorded during analysis, not canonical decisions unless separately approved with explicit decision evidence.
+
+| ID | Subject | Candidate recommendation / key constraint |
+|---|---|---|
+| D-01 | Object revision semantics | Linear canonical history with separate draft branches; immutable committed revisions |
+| D-02 | Logical identity and namespace | Opaque stable identity; issuer metadata separate; uniqueness domain and allocator unresolved |
+| D-03 | Digest coverage | Purpose-specific digests and explicit, unambiguous framing |
+| D-04 | Canonicalization | Conditional JCS where the data model fits; otherwise evaluate deterministic CBOR; semantic preprocessing remains explicit |
+| D-05 | Crypto profiles and algorithm policy | Separate profile, algorithm policy, key, and evidence registries |
+| D-06 | Trust, signer identity, and authority | Separate cryptographic validity, key trust, identity, authentication, authorization, and approval |
+| D-07 | Lifecycle and state dimensions | Keep object, key, policy, evidence, approval, and evaluation lifecycles distinct |
+| D-08 | Evidence graph and event model | Scoped event streams, explicit causality, versioned projections, independently checkpointed audit history |
+| D-09 | Invalidation propagation | Typed temporal dependency graph and policy-driven impact assessment; no automatic cascade by default |
+| D-10 | Independent verification | Multi-dimensional independence with separate relying-party/decision authority |
+| D-11 | Historical policy | Separate operation-time, current, historical-verification, new-operation, and incident policies |
+| D-12 | Failure recovery | Durable operation identity, explicit unknown outcomes, idempotency, and reconciliation |
+| D-13 | Migration | Snapshot-bound, versioned mapping, provenance-preserving migration with independent validation and controlled cutover |
+| D-14 | Risk acceptance | Separate risk assessment from acceptance; bind authority, scope, expiry, and review |
+| D-15 | Assurance and closure | Lifecycle-specific assurance case, evidence/argument/claim separation, explicit closure authority |
+
+## 4. Contract inventory IC-01–IC-10
+
+| Contract | Responsibility | Current known gap |
+|---|---|---|
+| IC-01 | Identity and issuer | Issuer trust, uniqueness registry, and allocation authority unresolved |
+| IC-02 | Revision commit | Full commit/event/recovery integration and authority details unresolved |
+| IC-03 | Canonical content and digest | Standalone contract specification incomplete |
+| IC-04 | Cryptographic trust and authority | Standalone contract specification incomplete |
+| IC-05 | Lifecycle transition | Policy ownership for cross-contract impact unresolved |
+| IC-06 | Evidence and verification | Exact interfaces to crypto, claim, and assurance results need closure |
+| IC-07 | Temporal policy | Authority and temporal policy conflict rules unresolved |
+| IC-08 | Durable operation and recovery | Recovery authority and cross-system reconciliation details unresolved |
+| IC-09 | Migration lineage and cutover | Migration/cutover authority and evidence requirements unresolved |
+| IC-10 | Governance and closure | Actual approvers, independent reviewer, and closure authority not appointed |
+
+## 5. Integrated contracts IC-R2-001–IC-R2-008
+
+### IC-R2-001 — Common Outcome Envelope
+
+Candidate envelope responsibilities:
+- Identify outcome domain and exact outcome-definition revision.
+- Bind subject/input references, procedure, policy, evaluator, evaluation/recording times, rationale, limitations, and correction/supersession lineage.
+- Keep common structure separate from domain-specific semantics.
+- Preserve historical meaning when definitions evolve.
+- Do not infer success or acceptance across domains.
+
+Candidate domain ownership:
+- Operation: IC-08.
+- Evidence, claims, assurance: IC-06.
+- Authorization: IC-04.
+- Approval, risk disposition, work closure: IC-10.
+- Migration validation: IC-09.
+- Test execution owner: not confirmed.
+- Finding disposition owner: not confirmed.
+- Dependency impact owner/boundary: not confirmed.
+- Cryptographic verification vs evidence appraisal: layered IC-04/IC-06 boundary proposed.
+
+Candidate outcome vocabularies were discussed for Lifecycle, Operation, Test, Evidence, Claim, Authorization, Approval, Risk, Finding, and Work Closure. They remain candidate domain vocabularies, not canonical enums.
+
+### IC-R2-002 — Typed Reference Contract
+
+Candidate reference kinds:
+- ObjectIdentityRef
+- ObjectRevisionRef
+- DraftRef
+- EventRef
+- SnapshotRef
+- PolicyRevisionRef
+- EvidenceRef
+- OperationRef
+- AttemptRef
+- ExternalResourceRef
+
+Candidate reference strengths:
+- IDENTITY_ONLY
+- EXACT
+- EXTERNAL_PINNED
+
+Candidate clauses REF-N01–REF-N30 require typed references, exact immutable binding, no implicit latest resolution, no strength promotion/demotion, resolution/authorization separation, freshness and scope handling, historical preservation, and explicit external pinning.
+
+Candidate tests REF-C01–REF-C26 were designed but not executed.
+
+### IC-R2-003 — Commit/Event/Recovery Integration
+
+Candidate requirements:
+- One authoritative local commit boundary.
+- Domain state, immutable revision, canonical head update, commit event, and outbox atomic within the same transaction boundary where supported.
+- Stable operation ID; same ID with a different semantic request rejected.
+- Publication and consumer processing are separate outcomes from commit.
+- At-least-once delivery with idempotent consumers; no unsupported exactly-once claim.
+- Unknown external outcome remains UNKNOWN until reconciled.
+- Restore reconciles databases, ledgers, event stores, outbox/inbox, brokers, external effects, audit, and projections.
+
+Candidate invariants/tests exist only as design. Historical labels such as IC03-R2-I/T have namespace ambiguity and must be preserved pending source reconciliation.
+
+### IC-R2-004 — Temporal Field Semantics
+
+Candidate requirements:
+- Distinguish wall clock, monotonic clock, logical clock, trusted timestamp, valid time, and transaction/record time.
+- Distinguish occurred, observed, received, recorded, committed, published, processed, effective, evaluated, trusted timestamp, valid-from/until, and expiry semantics.
+- Do not infer causality from wall-clock timestamps.
+- Preserve uncertainty, precision, accuracy, and clock-source context.
+- Retroactive policy effects require explicit authority, scope, rationale, and lineage.
+
+Candidate invariants TIME-I01–I25 and tests TIME-T01–T24 were designed, not executed.
+
+### IC-R2-005 — Evidence Evaluation and Assurance Boundary
+
+Candidate layers:
+1. Evidence acquisition and preservation.
+2. Evidence verification and appraisal.
+3. Claim evaluation.
+4. Assurance argument evaluation.
+5. Governance decision.
+6. Authorization and risk disposition.
+
+Keep evidence integrity, authenticity, claim support, assurance acceptance, approval, authorization, and risk acceptance separate. Assurance must bind lifecycle stage, scope, assumptions, limitations, exact subject/revision, evidence, procedure, policy, evaluator, and time.
+
+Candidate invariants/tests were designed, not executed. Historical prefixes IC05-R2-I/T are ambiguous and must not be silently renamed.
+
+### IC-R2-006 — Dependency Edge Registry
+
+Keep provenance, dependency, causality, reference, assurance, and lifecycle/impact graphs distinct. Edge direction, endpoint types, scope, temporal validity, propagation profile, and cycle policy must be explicit.
+
+Hard prerequisite graphs must be DAGs. Do not generalize this rule to all graph domains. Graph reachability does not itself prove semantic impact. No automatic invalidation cascade by default.
+
+Candidate invariants/tests were designed, not executed. Historical prefixes IC06-R2-I/T are ambiguous.
+
+### IC-R2-007 — Migration Identity and Operation Lineage
+
+Separate migration, migration revision, run, attempt, operation, checkpoint, snapshot, mapping revision, transformation revision, validation run, cutover, and recovery operation identities.
+
+Preserve source/target snapshot consistency boundaries, versioned mapping/transformation, CDC positions, validation, unmapped/lossy data, approvals, cutover, recovery, and reconciliation. Same digest does not prove same logical identity. Rollback must not erase history.
+
+Candidate invariants/tests were designed, not executed. Historical prefixes IC07-R2-I/T are ambiguous.
+
+### IC-R2-008 — Cryptographic Profile Integration
+
+Keep separate registries for cryptographic profiles, algorithm policy, keys, certificates/trust, evidence, and verifiers.
+
+Separate digest, signature, key agreement, KEM, KDF, MAC, encryption, and timestamping operations. Fully specify algorithm identifiers and parameters; no silent defaults or fallback. Separate cryptographic verification, key/trust, signer identity, authority, evidence appraisal, claims, assurance, and governance.
+
+PQC distinctions recorded:
+- ML-KEM is key encapsulation, not a signature.
+- ML-DSA is a digital signature.
+- SLH-DSA is a stateless hash-based signature.
+
+Preserve historical signatures/digests and add migration evidence rather than rewriting history. Candidate invariants/tests were designed, not executed. Historical prefixes IC08-R2-I/T are ambiguous.
+
+## 6. Global integration decisions CONS-DEC-01–12
+
+Analysis of CONS-DEC-01–06 preceded the current summary; their detailed source records are not present in this archive. Do not invent their exact wording. CONS-DEC-07–12 were analyzed as follows:
+
+| ID | Candidate recommendation | Unresolved |
+|---|---|---|
+| CONS-DEC-07 | Global definition catalog plus domain-owned authoritative definition registries | Registry authority, protocol, federation |
+| CONS-DEC-08 | One authoritative semantic owner per outcome domain | Testing, QA/Finding, dependency-impact owners |
+| CONS-DEC-09 | Layered ownership: IC-04 crypto/trust; IC-06 evidence/claim/assurance | Formal result interfaces and standalone IC-04 contract |
+| CONS-DEC-10 | Separate graph structure, impact assessment, and lifecycle transition | Domain impact-policy owner |
+| CONS-DEC-11 | Immutable definitions plus explicit versioned compatibility mappings | Semantic-equivalence governance and compatibility policy |
+| CONS-DEC-12 | Separate correction, reevaluation, supersession, and reopening operations | Domain-specific authority, cardinality, and triggers |
+
+Important distinctions:
+- Correction does not overwrite the historical record.
+- Reevaluation creates a new evaluation under a new context and does not prove the previous evaluation was wrong.
+- Supersession preserves the old record and binds scope/effective time.
+- Reopening is a workflow/lifecycle transition, not outcome mutation.
+
+## 7. Global reconciliation contracts IC-01–IC-10
+
+Candidate integration contracts:
+- IC-01 Identity & Issuer.
+- IC-02 Revision Commit.
+- IC-03 Canonical Content & Digest.
+- IC-04 Cryptographic Trust & Authority.
+- IC-05 Lifecycle Transition.
+- IC-06 Evidence & Verification Result.
+- IC-07 Temporal Policy.
+- IC-08 Durable Operation & Recovery.
+- IC-09 Migration Lineage & Cutover.
+- IC-10 Governance & Closure.
+
+Temporary global findings WPA-GR-01–WPA-GR-10 were recorded for missing commit/event durability, identity authority, digest profile, crypto/authorization boundary, lifecycle/invalidation, recovery/migration, temporal policy, lifecycle-specific assurance, authority matrix, and independent reviewer. These are not promoted QA findings.
+
+## 8. WP-A-R2-R3 traceability work
+
+A contract-level traceability inventory was drafted for IC-01–IC-10 and IC-R2-001–008. It maps responsibility families to consumers, acceptance evidence categories, and unresolved authority. It is not yet clause-level traceability.
+
+Known traceability gaps:
+- TR-G01: normative clause to acceptance criterion.
+- TR-G02: acceptance criterion to executable or otherwise appropriate verification.
+- TR-G03: test/verification to evidence artifact.
+- TR-G04: evidence to evaluator/procedure/policy.
+- TR-G05: decision to approving authority.
+- TR-G06: finding to remediation, retest, and closure.
+- TR-G07: legacy ID to canonical candidate ID.
+- TR-G08: domain owner to accountable authority.
+
+R3 findings:
+- R3-F01: legacy ID namespace ambiguity.
+- R3-F02: full source artifact inventory missing.
+- R3-F03: IC-03 standalone specification incomplete.
+- R3-F04: IC-04 standalone specification incomplete.
+- R3-F05: clause-to-criterion links incomplete.
+- R3-F06: criterion-to-test links incomplete.
+- R3-F07: test-to-evidence links incomplete.
+- R3-F08: owner and authority assignments unconfirmed.
+- R3-F09: independent reviewer not appointed.
+- R3-F10: canonical migration mapping not approved.
+
+These are temporary workstream findings, not QA records.
+
+### Known historical ID ambiguity
+
+The following prefixes were used in earlier design notes:
+- IC03-R2-I/T: intended commit/event/recovery work (IC-R2-003).
+- IC05-R2-I/T: intended evidence/assurance work (IC-R2-005).
+- IC06-R2-I/T: intended dependency graph work (IC-R2-006).
+- IC07-R2-I/T: intended migration work (IC-R2-007).
+- IC08-R2-I/T: intended crypto integration work (IC-R2-008).
+
+Preserve all legacy labels. Do not assign canonical IDs or one-to-one mappings until original source artifacts are available and reconciled.
+
+### Source availability checkpoint
+
+The Project/Library search performed during the conversation did not locate authoritative WP-A source artifacts. Summaries are available in conversation context, but they do not establish original clause text, exact test definitions, approvals, or provenance.
+
+Use these source states:
+- SOURCE_NOT_AVAILABLE
+- SUMMARY_ONLY
+- AMBIGUOUS
+- RECONSTRUCTED_DRAFT
+- SOURCE_VERIFIED
+
+Do not reconstruct historical content and label it original.
+
+## 9. Current status and next steps
+
+| Work item | Status |
+|---|---|
+| WP-A Parts 1–10 analysis | Conversation summaries available |
+| D-01–D-15 | Recommendations; specific approval not established |
+| IC-01–IC-10 | Partial candidate specifications; IC-03/04 incomplete |
+| IC-R2-001–008 | Candidate design summaries |
+| CONS-DEC-01–12 | Analysis summarized; not canonicalized |
+| Contract-level traceability inventory | Drafted in conversation |
+| Clause-level traceability | Blocked by missing source artifacts |
+| Legacy ID migration | Proposed only; blocked |
+| Acceptance/test/evidence mapping | Partial |
+| Authority matrix | Unresolved |
+| Implementation | Not started/verified |
+| Tests/schema validation | Not executed |
+| Independent review | Not performed |
+| WP-A closure | Not ready; OPEN |
+
+Next work:
+1. Recover original WP-A source artifacts from the originating conversation/export or user-provided files.
+2. Extract exact clauses, invariants, acceptance criteria, tests, findings, and decisions.
+3. Reconcile source provenance and duplicate IDs.
+4. Preserve legacy IDs and prepare explicit mapping candidates.
+5. Complete clause → criterion → verification → evidence → authority traceability.
+6. Resolve IC-03 and IC-04 standalone contract gaps.
+7. Obtain required governance approvals before canonicalization or implementation.
+8. Execute validation and tests only after specifications and environments are defined.
+9. Obtain independent review and closure approval before closing WP-A.
+
+## 10. Repository maintenance policy
+
+The user has authorized proactive inspection, creation, editing, validation, and GitHub commits/pushes for this project, with work saved to GitHub by default.
+
+This authorization does not permit:
+- presenting candidate recommendations as approved policy;
+- changing the fixed curriculum structure or Chapter Index without proper approval;
+- fabricating source provenance, test results, reviews, or completion;
+- destructive or irreversible changes without explicit approval;
+- bypassing the Chapter Completion Gate.
+
+Every repository update should report exact paths, commit identifiers, validation performed, limitations, and remaining blockers.
