@@ -39,7 +39,7 @@ These are WP-A working labels, not standardized external statuses.
 |---|---|---|---|---|
 | SA-01 | WP-A Parts 1–10 | Detailed conversation summaries | SUMMARY_ONLY | Original part-by-part source records unavailable |
 | SA-02 | D-01–D-15 | Recommendation summaries | SUMMARY_ONLY | Exact decision records, rationale, and approval evidence unavailable |
-| SA-03 | IC-01–IC-10 | Partial contract descriptions | SUMMARY_ONLY | IC-03 and IC-04 standalone specifications incomplete; other contracts also need source-level reconciliation |
+| SA-03 | IC-01–IC-10 historical source family | Partial contract descriptions | SUMMARY_ONLY | Original contract source records unavailable; reconstructed drafts are tracked separately as SA-12 and SA-13 |
 | SA-04 | IC-R2-001–IC-R2-008 | Candidate contract summaries | SUMMARY_ONLY | Full clauses, schemas, revision history, and acceptance records unavailable |
 | SA-05 | CONS-DEC-01–CONS-DEC-12 | Analysis summaries | SUMMARY_ONLY | Exact source records for CONS-DEC-01–06 missing; 07–12 remain recommendations |
 | SA-06 | Invariants | Historical ID families and ranges | AMBIGUOUS | Full invariant statements and stable namespace mapping unavailable |
@@ -47,7 +47,7 @@ These are WP-A working labels, not standardized external statuses.
 | SA-08 | Test cases | Test family names/ranges and scenario summaries | AMBIGUOUS | Exact setup, action, oracle, expected result, and execution evidence unavailable |
 | SA-09 | Findings | Temporary finding families and summaries | SUMMARY_ONLY | Original finding records, severity rationale, owner, remediation, and closure evidence unavailable |
 | SA-10 | Approval and authority records | No verified records in inspected material | SOURCE_NOT_AVAILABLE | Approvers, delegated authority, decision scope, and approval evidence not established |
-| SA-11 | Independent review records | No verified records in inspected material | SOURCE_NOT_AVAILABLE | Reviewer, independence basis, review scope, and report not established |
+| SA-11 | Independent review records | No verified records in inspected material | SOURCE_NOT_AVAILABLE | Reviewer, independence basis, review scope, and report not established |\n| SA-12 | IC-03 reconstructed contract draft | New draft derived from Parts 1–4, D-03/D-04 and IC-R2-008 summaries | RECONSTRUCTED_DRAFT | Not historical source; needs source comparison, decisions, schema, vectors, tests, and approval |\n| SA-13 | IC-04 reconstructed contract draft | New draft derived from Parts 5–7, D-05/D-06 and IC-R2-008 summaries | RECONSTRUCTED_DRAFT | Not historical source; needs source comparison, profiles, schemas, tests, review, and approval |
 
 ### 3.1 Repository inspection evidence
 
