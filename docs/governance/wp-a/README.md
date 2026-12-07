@@ -334,7 +334,7 @@ Every repository update should report exact paths, commit identifiers, validatio
 Two supporting registers are maintained separately so that the main archive remains a navigable summary:
 
 - [Source Artifact Register](source-register.md) — inventories available summaries, missing authoritative sources, historical ID families, source-state semantics, and recovery criteria.
-- [Contract-Level Traceability Matrix](traceability-matrix.md) — maps IC-01–IC-10 at contract level to candidate decisions, verification focus, evidence needs, and unresolved gaps.
+- [Contract-Level Traceability Matrix](traceability-matrix.md) — maps IC-01–IC-10 at contract level to candidate decisions, verification focus, evidence needs, and unresolved gaps.\n- [IC-03 / IC-04 Cross-Contract Consistency Audit](IC-03-IC-04-cross-contract-audit.md) — records 12 temporary interface/ownership findings; design review only, not independent assurance.
 
 The new registers are **draft working artifacts**. The contract-level matrix is not clause-level traceability. No row is considered source-verified unless exact source records and provenance are attached. The source register's repository inspection also corrects an earlier wording error: the repository was not empty; `go.mod` and `main.go` already existed, while the governance documentation area had not yet been populated.
 
@@ -349,8 +349,8 @@ The new registers are **draft working artifacts**. The contract-level matrix is 
 | Historical source recovery | BLOCKED |
 | Exact clause-level traceability | BLOCKED_SOURCE |
 | Legacy ID item-level mapping | AMBIGUOUS / BLOCKED |
-| IC-03 standalone specification | Incomplete |
-| IC-04 standalone specification | Incomplete |
+| IC-03 | Reconstructed Draft v0.1; cross-contract audit performed; not approved or tested |
+| IC-04 | Reconstructed Draft v0.1; cross-contract audit performed; not approved or tested |
 | Test execution / schema validation | NOT EXECUTED |
 | Independent review | NOT PERFORMED |
 | WP-A | OPEN |
@@ -366,3 +366,23 @@ To make progress despite unavailable historical source artifacts, new candidate 
 - [IC-04 — Cryptographic Trust & Authority Contract](IC-04-cryptographic-trust-authority.md)
 
 These are not recovered originals, not canonical, and not approved. Their new candidate acceptance IDs must not be mapped to legacy acceptance IDs without source reconciliation. Both require exact profile/schema decisions, validation, test execution, independent review, and explicit approval. IC-03/IC-04 are therefore still open work items; the drafts do not close WP-A.
+
+
+## 13. IC-03 / IC-04 cross-contract audit checkpoint
+
+The reconstructed IC-03 and IC-04 drafts were compared for ownership boundaries and interface consistency. The resulting audit records 12 temporary findings. Key proposed boundaries are: IC-03 owns canonical content and digest semantics; IC-04 owns cryptographic primitive profiles, key/trust and signature operations; IC-06 owns evidence/claim/assurance appraisal; IC-07 owns temporal semantics; IC-08 owns durable operations; IC-09 owns migration; IC-10 owns governance decisions. These boundaries remain recommendations pending governance approval.
+
+| Work item | Status |
+|---|---|
+| IC-03 / IC-04 document comparison | Performed by assistant; not independent |
+| Temporary cross-contract findings | 12 recorded; none closed |
+| Candidate ownership boundary | Draft recommendation |
+| Typed interface schemas | Not defined |
+| Golden vectors / cryptographic conformance | Not created / not executed |
+| Security, fuzz, recovery and migration tests | Not executed |
+| Historical source comparison | BLOCKED_SOURCE |
+| Independent review | NOT PERFORMED |
+| IC-03 / IC-04 approval | NOT APPROVED |
+| WP-A | OPEN |
+
+The audit is persisted as a working artifact only. It does not authorize implementation, resolve historical source gaps, approve the contract boundaries, or close WP-A.
