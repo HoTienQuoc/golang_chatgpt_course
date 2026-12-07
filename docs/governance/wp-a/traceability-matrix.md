@@ -140,3 +140,20 @@ These drafts improve standalone specification coverage but do not recover histor
 ## 10. Next step
 
 Recover source artifacts and populate the matrix from exact records. Until then, use this document as a gap map only, not as evidence that requirements have been satisfied.
+
+
+## 11. IC-03 / IC-04 typed interface draft
+
+[Typed Interface Contract Draft](IC-03-IC-04-interface-contracts.md) proposes typed boundaries and field groups for `CanonicalContentResult`, `DigestResult`, `SignedStatement` / `SignatureEvidence`, and `CryptographicVerificationResult`.
+
+| Traceability dimension | Current status |
+|---|---|
+| Contract/interface design | RECONSTRUCTED_INTERFACE_DRAFT; candidate only |
+| Exact historical clauses and legacy ID mapping | BLOCKED_SOURCE / AMBIGUOUS |
+| Candidate interface acceptance criteria | Draft-local IF-AC-01–15; not mapped to legacy criteria |
+| Machine-readable schemas and byte-level profiles | NOT DEFINED |
+| Verification execution and evidence | NOT_EVALUATED |
+| Ownership/approval authority | BLOCKED_AUTHORITY |
+| Independent review | NOT PERFORMED |
+
+The interface draft is a design artifact, not evidence that any criterion has been satisfied. It does not close the 12 temporary cross-contract findings or authorize implementation.
