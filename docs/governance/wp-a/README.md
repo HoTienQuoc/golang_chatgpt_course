@@ -75,8 +75,8 @@ The following are recommendations recorded during analysis, not canonical decisi
 |---|---|---|
 | IC-01 | Identity and issuer | Issuer trust, uniqueness registry, and allocation authority unresolved |
 | IC-02 | Revision commit | Full commit/event/recovery integration and authority details unresolved |
-| IC-03 | Canonical content and digest | Standalone contract specification incomplete |
-| IC-04 | Cryptographic trust and authority | Standalone contract specification incomplete |
+| IC-03 | Canonical content and digest | Reconstructed draft v0.1 exists; source comparison, profile decisions, schema, vectors, tests, and approval remain open |
+| IC-04 | Cryptographic trust and authority | Reconstructed draft v0.1 exists; source comparison, profile/key/trust decisions, tests, review, and approval remain open |
 | IC-05 | Lifecycle transition | Policy ownership for cross-contract impact unresolved |
 | IC-06 | Evidence and verification | Exact interfaces to crypto, claim, and assurance results need closure |
 | IC-07 | Temporal policy | Authority and temporal policy conflict rules unresolved |
@@ -356,3 +356,13 @@ The new registers are **draft working artifacts**. The contract-level matrix is 
 | WP-A | OPEN |
 
 These updates improve documentation and traceability planning only. They do not resolve source gaps, approve candidate decisions, authorize implementation, or satisfy the Chapter Completion Gate.
+
+
+## 12. Reconstructed standalone contract drafts
+
+To make progress despite unavailable historical source artifacts, new candidate drafts were created from the available summaries and explicitly labeled `RECONSTRUCTED_DRAFT`:
+
+- [IC-03 — Canonical Content & Digest Contract](IC-03-canonical-content-digest.md)
+- [IC-04 — Cryptographic Trust & Authority Contract](IC-04-cryptographic-trust-authority.md)
+
+These are not recovered originals, not canonical, and not approved. Their new candidate acceptance IDs must not be mapped to legacy acceptance IDs without source reconciliation. Both require exact profile/schema decisions, validation, test execution, independent review, and explicit approval. IC-03/IC-04 are therefore still open work items; the drafts do not close WP-A.
