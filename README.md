@@ -5,6 +5,8 @@ This repository contains the learner-maintained Go curriculum, labs, projects, r
 ## Governance and work records
 
 - [WP-A architecture/governance workstream archive](docs/governance/wp-a/README.md)
+- [WP-A source artifact register](docs/governance/wp-a/source-register.md)
+- [WP-A contract-level traceability matrix](docs/governance/wp-a/traceability-matrix.md)
 
 ## Project invariants
 
@@ -14,6 +16,8 @@ This repository contains the learner-maintained Go curriculum, labs, projects, r
 - Distinguish draft proposals from approved decisions. An assistant recommendation is not an approval.
 - Record validation honestly; never claim tests, reviews, commits, or approvals that have not occurred.
 
-## Status
+## Repository status
 
-This repository was found empty on the default branch `main` when this documentation bootstrap was performed. The initial documentation records the current governance state and does not claim that historical work was previously committed.
+The repository already contained the Go module metadata (`go.mod`) and `main.go` before the governance documentation bootstrap. The governance documentation was then initialized under `docs/governance/wp-a/`.
+
+The WP-A documents are working archives and gap registers derived from available project conversation summaries. They do not claim that missing historical source artifacts have been recovered, that candidate decisions are approved, or that WP-A has been implemented, tested, independently reviewed, or closed.
