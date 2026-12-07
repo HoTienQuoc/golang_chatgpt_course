@@ -36,7 +36,7 @@ No row in this matrix should be read as VERIFIED unless supporting source record
 | IC-01 Identity & Issuer | Stable logical identity, issuer provenance, uniqueness and allocation | D-02; IC-R2-002 | Duplicate allocation, issuer trust, identity immutability, retirement/reuse, split/merge mapping | Issuance records, registry snapshot, uniqueness checks, issuer trust evidence, mapping review | PARTIAL / BLOCKED_SOURCE |
 | IC-02 Revision Commit | Immutable committed revisions, canonical head, optimistic concurrency, commit/event consistency | D-01; IC-R2-003 | Stale writer, atomic commit boundary, retry/replay, crash recovery, immutable history | Commit ledger, transaction/outbox evidence, event records, concurrency and recovery test results | PARTIAL / BLOCKED_SOURCE |
 | IC-03 Canonical Content & Digest | Semantic model, canonical serialization, digest coverage and domain separation | D-03, D-04; IC-R2-008 | Golden vectors, canonical byte equivalence, Unicode/number/null/array edge cases, digest framing | Normative profile, schema revision, golden vectors, cross-implementation results, digest verification records | BLOCKED_SOURCE; standalone spec incomplete |
-| IC-04 Cryptographic Trust & Authority | Profiles, algorithms, keys, certificates, identity, trust, delegation and authorization boundaries | D-05, D-06; IC-R2-008 | Fully specified algorithms, key purpose/lifecycle, signature validation, trust/identity/authority separation, compromise/revocation | Profile/policy registry revisions, key/cert evidence, verifier provenance, historical policy and authorization results | BLOCKED_SOURCE; standalone spec incomplete |
+| IC-04 Cryptographic Trust & Authority | Profiles, algorithms, keys, certificates, identity, trust, delegation and authorization boundaries | D-05, D-06; IC-R2-008 | Fully specified algorithms, key purpose/lifecycle, signature validation, trust/identity/authority separation, compromise/revocation | Profile/policy registry revisions, key/cert evidence, verifier provenance, historical policy and authorization results | RECONSTRUCTED_DRAFT v0.1; historical source blocked; not approved/tested |
 | IC-05 Lifecycle Transition | State/transition ownership, guards, lifecycle separation and impact handling | D-07, D-09; IC-R2-006 | Valid transitions, stale state, unauthorized transition, propagation boundaries, cycle semantics | Transition specification, policy revisions, event history, state-machine tests, impact assessment | PARTIAL / BLOCKED_SOURCE |
 | IC-06 Evidence & Verification | Evidence acquisition/preservation, appraisal, claims, assurance and verification results | D-10, D-15; IC-R2-005, IC-R2-008 | Evidence integrity/authenticity, exact subject binding, claim support, assurance scope, verifier independence | Evidence manifest, chain of custody, appraisal procedure/policy, claim/assurance evaluation, independent review | PARTIAL / BLOCKED_SOURCE |
 | IC-07 Temporal Policy | Time semantics, historical policy, valid-time/record-time, trusted time | D-11; IC-R2-004 | Clock semantics, timestamp validation, temporal policy selection, retroactive effects and re-evaluation | Time-source metadata, policy revisions, timestamp tokens, evaluation records, clock/temporal tests | PARTIAL / BLOCKED_SOURCE |
@@ -115,7 +115,7 @@ When source artifacts become available, each row must include:
 
 Do not fabricate clause IDs or exact text from summary paragraphs.
 
-## 7. Current assessment
+## 7. Reconstructed contract drafts\n\nTwo new working drafts were created from available summaries, explicitly labeled `RECONSTRUCTED_DRAFT`:\n- [IC-03 — Canonical Content & Digest Contract](IC-03-canonical-content-digest.md)\n- [IC-04 — Cryptographic Trust & Authority Contract](IC-04-cryptographic-trust-authority.md)\n\nThese drafts improve standalone specification coverage but do not recover historical source text, resolve governance decisions, or establish approval. Their candidate acceptance criteria are new draft identifiers, not replacements for legacy criteria.\n\n## 8. Current assessment
 
 - Contract-level map: **PARTIAL**, based on summaries.
 - Clause-level traceability: **BLOCKED_SOURCE**.
@@ -125,6 +125,6 @@ Do not fabricate clause IDs or exact text from summary paragraphs.
 - Independent assurance: **NOT PERFORMED**.
 - WP-A closure readiness: **NOT READY**.
 
-## 8. Next step
+## 9. Next step
 
 Recover source artifacts and populate the matrix from exact records. Until then, use this document as a gap map only, not as evidence that requirements have been satisfied.
