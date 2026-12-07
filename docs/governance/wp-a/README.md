@@ -327,3 +327,32 @@ This authorization does not permit:
 - bypassing the Chapter Completion Gate.
 
 Every repository update should report exact paths, commit identifiers, validation performed, limitations, and remaining blockers.
+
+
+## 11. R3 source reconciliation and traceability artifacts
+
+Two supporting registers are maintained separately so that the main archive remains a navigable summary:
+
+- [Source Artifact Register](source-register.md) — inventories available summaries, missing authoritative sources, historical ID families, source-state semantics, and recovery criteria.
+- [Contract-Level Traceability Matrix](traceability-matrix.md) — maps IC-01–IC-10 at contract level to candidate decisions, verification focus, evidence needs, and unresolved gaps.
+
+The new registers are **draft working artifacts**. The contract-level matrix is not clause-level traceability. No row is considered source-verified unless exact source records and provenance are attached. The source register's repository inspection also corrects an earlier wording error: the repository was not empty; `go.mod` and `main.go` already existed, while the governance documentation area had not yet been populated.
+
+### R3 checkpoint after register creation
+
+| Work item | Status |
+|---|---|
+| Repository tree inspection | Performed on default branch `main` |
+| README repository-status correction | Updated |
+| Source Artifact Register | Created; draft |
+| Contract-Level Traceability Matrix | Created; draft |
+| Historical source recovery | BLOCKED |
+| Exact clause-level traceability | BLOCKED_SOURCE |
+| Legacy ID item-level mapping | AMBIGUOUS / BLOCKED |
+| IC-03 standalone specification | Incomplete |
+| IC-04 standalone specification | Incomplete |
+| Test execution / schema validation | NOT EXECUTED |
+| Independent review | NOT PERFORMED |
+| WP-A | OPEN |
+
+These updates improve documentation and traceability planning only. They do not resolve source gaps, approve candidate decisions, authorize implementation, or satisfy the Chapter Completion Gate.
