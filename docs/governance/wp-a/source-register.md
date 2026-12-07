@@ -47,7 +47,7 @@ These are WP-A working labels, not standardized external statuses.
 | SA-08 | Test cases | Test family names/ranges and scenario summaries | AMBIGUOUS | Exact setup, action, oracle, expected result, and execution evidence unavailable |
 | SA-09 | Findings | Temporary finding families and summaries | SUMMARY_ONLY | Original finding records, severity rationale, owner, remediation, and closure evidence unavailable |
 | SA-10 | Approval and authority records | No verified records in inspected material | SOURCE_NOT_AVAILABLE | Approvers, delegated authority, decision scope, and approval evidence not established |
-| SA-11 | Independent review records | No verified records in inspected material | SOURCE_NOT_AVAILABLE | Reviewer, independence basis, review scope, and report not established |\n| SA-12 | IC-03 reconstructed contract draft | New draft derived from Parts 1–4, D-03/D-04 and IC-R2-008 summaries | RECONSTRUCTED_DRAFT | Not historical source; needs source comparison, decisions, schema, vectors, tests, and approval |\n| SA-13 | IC-04 reconstructed contract draft | New draft derived from Parts 5–7, D-05/D-06 and IC-R2-008 summaries | RECONSTRUCTED_DRAFT | Not historical source; needs source comparison, profiles, schemas, tests, review, and approval |
+| SA-11 | Independent review records | No verified records in inspected material | SOURCE_NOT_AVAILABLE | Reviewer, independence basis, review scope, and report not established |\n| SA-12 | IC-03 reconstructed contract draft | New draft derived from Parts 1–4, D-03/D-04 and IC-R2-008 summaries | RECONSTRUCTED_DRAFT | Not historical source; needs source comparison, decisions, schema, vectors, tests, and approval |\n| SA-13 | IC-04 reconstructed contract draft | New draft derived from Parts 5–7, D-05/D-06 and IC-R2-008 summaries | RECONSTRUCTED_DRAFT | Not historical source; needs source comparison, profiles, schemas, tests, review, and approval |\n| SA-14 | IC-03/IC-04 cross-contract consistency audit | New audit comparing current reconstructed drafts with available WP-A contract summaries | RECONSTRUCTED_AUDIT_DRAFT | Assistant-performed design inspection only; not independent review, historical source, test evidence, or approval |
 
 ### 3.1 Repository inspection evidence
 
@@ -133,7 +133,7 @@ R3 source reconciliation cannot be marked complete until:
 - Exact clause reconstruction: **BLOCKED**.
 - Legacy ID migration: **BLOCKED**.
 - Clause-level traceability: **BLOCKED**.
-- Conversation summaries: usable as **SUMMARY_ONLY** planning material.
+- Conversation summaries: usable as **SUMMARY_ONLY** planning material.\n- IC-03/IC-04 cross-contract audit: **RECONSTRUCTED_AUDIT_DRAFT**; 12 temporary findings; no findings closed.
 - WP-A: **OPEN**.
 - No tests, schema validation, independent review, canonicalization, or implementation are claimed by this register.
 
