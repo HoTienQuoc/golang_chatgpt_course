@@ -1,0 +1,130 @@
+# WP-A-R2-R3 — Contract-Level Traceability Matrix
+
+> **Status:** Draft v0.1. This is a contract-level coverage map, not clause-level traceability and not an approval record. WP-A remains **OPEN**.
+
+- Recorded: 2026-12-07
+- Repository: `HoTienQuoc/golang_chatgpt_course`
+- Source register: [WP-A Source Artifact Register](source-register.md)
+- Parent archive: [WP-A Workstream Archive](README.md)
+
+## 1. Traceability model
+
+The target traceability chain is:
+
+`Source Artifact / Normative Clause → Decision & Owner → Acceptance Criterion → Verification Method → Test/Review Execution → Evidence Artifact → Independent Evaluation → Approval / Closure`
+
+A link is not considered complete merely because two records mention the same topic. Each edge must identify exact source and target revisions, relationship semantics, provenance, and status.
+
+### 1.1 Link status vocabulary
+
+| Status | Meaning |
+|---|---|
+| `VERIFIED` | Both endpoints and the relationship were checked against source evidence |
+| `PARTIAL` | A high-level relationship exists, but exact clause/item linkage is missing |
+| `PROPOSED` | Candidate mapping only |
+| `BLOCKED_SOURCE` | Original source endpoint unavailable |
+| `BLOCKED_AUTHORITY` | Required accountable/approving authority unknown |
+| `NOT_EVALUATED` | No verification activity/evidence was supplied |
+| `NOT_APPLICABLE` | Applicability explicitly assessed and justified |
+
+No row in this matrix should be read as VERIFIED unless supporting source records are added.
+
+## 2. Contract-level matrix
+
+| Contract | Primary responsibility | Candidate decision references | Candidate acceptance/verification focus | Evidence required | Current traceability |
+|---|---|---|---|---|---|
+| IC-01 Identity & Issuer | Stable logical identity, issuer provenance, uniqueness and allocation | D-02; IC-R2-002 | Duplicate allocation, issuer trust, identity immutability, retirement/reuse, split/merge mapping | Issuance records, registry snapshot, uniqueness checks, issuer trust evidence, mapping review | PARTIAL / BLOCKED_SOURCE |
+| IC-02 Revision Commit | Immutable committed revisions, canonical head, optimistic concurrency, commit/event consistency | D-01; IC-R2-003 | Stale writer, atomic commit boundary, retry/replay, crash recovery, immutable history | Commit ledger, transaction/outbox evidence, event records, concurrency and recovery test results | PARTIAL / BLOCKED_SOURCE |
+| IC-03 Canonical Content & Digest | Semantic model, canonical serialization, digest coverage and domain separation | D-03, D-04; IC-R2-008 | Golden vectors, canonical byte equivalence, Unicode/number/null/array edge cases, digest framing | Normative profile, schema revision, golden vectors, cross-implementation results, digest verification records | BLOCKED_SOURCE; standalone spec incomplete |
+| IC-04 Cryptographic Trust & Authority | Profiles, algorithms, keys, certificates, identity, trust, delegation and authorization boundaries | D-05, D-06; IC-R2-008 | Fully specified algorithms, key purpose/lifecycle, signature validation, trust/identity/authority separation, compromise/revocation | Profile/policy registry revisions, key/cert evidence, verifier provenance, historical policy and authorization results | BLOCKED_SOURCE; standalone spec incomplete |
+| IC-05 Lifecycle Transition | State/transition ownership, guards, lifecycle separation and impact handling | D-07, D-09; IC-R2-006 | Valid transitions, stale state, unauthorized transition, propagation boundaries, cycle semantics | Transition specification, policy revisions, event history, state-machine tests, impact assessment | PARTIAL / BLOCKED_SOURCE |
+| IC-06 Evidence & Verification | Evidence acquisition/preservation, appraisal, claims, assurance and verification results | D-10, D-15; IC-R2-005, IC-R2-008 | Evidence integrity/authenticity, exact subject binding, claim support, assurance scope, verifier independence | Evidence manifest, chain of custody, appraisal procedure/policy, claim/assurance evaluation, independent review | PARTIAL / BLOCKED_SOURCE |
+| IC-07 Temporal Policy | Time semantics, historical policy, valid-time/record-time, trusted time | D-11; IC-R2-004 | Clock semantics, timestamp validation, temporal policy selection, retroactive effects and re-evaluation | Time-source metadata, policy revisions, timestamp tokens, evaluation records, clock/temporal tests | PARTIAL / BLOCKED_SOURCE |
+| IC-08 Durable Operation & Recovery | Operation identity, durable intent, retries, unknown outcomes and reconciliation | D-12; IC-R2-003 | Idempotency scope, duplicate delivery, unknown external outcome, crash/restore reconciliation | Operation ledger, attempt records, outbox/inbox, external reconciliation records, fault-injection results | PARTIAL / BLOCKED_SOURCE |
+| IC-09 Migration Lineage & Cutover | Snapshot, mapping/transformation, CDC, validation, cutover and recovery lineage | D-13; IC-R2-007 | Snapshot consistency, identity mapping, lossy transformation, CDC checkpoint, validation and rollback/forward recovery | Source/target snapshots, mapping/transformation revisions, checkpoint logs, validation reports, cutover approval | PARTIAL / BLOCKED_SOURCE |
+| IC-10 Governance & Closure | Decision authority, approval, risk acceptance, independent review and work closure | D-14, D-15; IC-R2-001, IC-R2-005 | Authority scope, separation of duties, risk acceptance, exception expiry, assurance case and closure gate | Authority matrix, signed/attributed decisions, risk records, review report, closure evidence | BLOCKED_AUTHORITY / BLOCKED_SOURCE |
+
+**Important:** these are candidate mappings from the available summaries. They are not verified clause-to-decision links and do not confirm ownership.
+
+## 3. Cross-contract integration traceability
+
+| Integration area | Contract participants | Required relationship | Current gap |
+|---|---|---|---|
+| Identity to revision | IC-01, IC-02 | Every revision belongs to a stable identity and has attributable creation/commit provenance | Atomic first-creation and issuer-vs-commit authority need exact clauses |
+| Revision to digest | IC-02, IC-03 | Digest binds exact immutable revision and defined bytes | Canonical byte profile and revision digest coverage not finalized |
+| Digest/signature to authority | IC-03, IC-04, IC-06, IC-10 | Integrity, signature, identity, authorization, approval and assurance remain separate | IC-04 standalone interfaces incomplete |
+| Commit to event/recovery | IC-02, IC-08 | Commit point, event/outbox, operation ledger and recovery outcomes reconcile | Storage transaction boundary and restore contract need formal acceptance |
+| Lifecycle to dependency impact | IC-05, IC-R2-006, IC-06, IC-10 | Graph analysis informs policy assessment; state transition requires authorized decision | Impact policy owner and edge-specific propagation unresolved |
+| Evidence to claim/assurance | IC-06, IC-04, IC-10 | Evidence appraisal supports scoped claim evaluation; governance decision remains separate | Evidence/result schema and contradiction handling unresolved |
+| Temporal policy to historical verification | IC-07, IC-04, IC-06, IC-10 | Every evaluation binds policy revision and relevant time semantics | Authority for retroactive effect and historical policy conflicts unresolved |
+| Migration to identity and history | IC-09, IC-01, IC-02, IC-06, IC-10 | Source/target identities, snapshots, transformations, operations and approvals retain lineage | Original mapping and cutover authority absent |
+| Closure to all evidence | IC-10 and all contracts | Closure binds exact scope, accepted residual risk, unresolved findings, review and authority | No closure authority or independent reviewer appointed |
+
+## 4. Verification-method mapping
+
+Not every requirement should be tested only with unit tests. The method must match the claim.
+
+| Verification method | Appropriate use | Minimum evidence |
+|---|---|---|
+| Static/schema validation | Required fields, types, enums, references, schema compatibility | Validator/tool version, input revision, output, diagnostics |
+| Unit/property-based tests | Local invariants, canonicalization, parsing, edge cases | Test source revision, generator/seed, environment, result |
+| Golden-vector/conformance tests | Canonical bytes, digests, signatures, interoperable encodings | Exact vectors, profile revision, implementation versions, expected bytes/results |
+| State-transition tests | Allowed/forbidden transitions, concurrency and stale state | State model, action sequence, expected/actual transitions |
+| Integration tests | Transaction boundaries, outbox/inbox, registries and cross-contract behavior | Environment, configuration, run logs, correlated IDs |
+| Fault injection/recovery tests | Crash, timeout, duplicate delivery, restore, unknown outcome | Fault point, recovery trace, final reconciliation |
+| Formal modeling/model checking | Properties over an explicit abstract model | Model revision, assumptions, tool/version, explored state space, counterexamples |
+| Manual/independent review | Authority, semantics, threat model, assurance argument, source fidelity | Reviewer identity, independence basis, scope, checklist/report, findings |
+| Operational validation | Migration, cutover, monitoring, restore and external reconciliation | Snapshots, checkpoints, validation report, approval, reconciliation |
+
+A method being listed does not mean it was executed.
+
+## 5. Current gap register
+
+| Gap ID | Description | Severity proposal | Status |
+|---|---|---|---|
+| TR-G01 | Original normative clauses unavailable for exact clause-to-decision links | Critical | BLOCKED_SOURCE |
+| TR-G02 | Clause-to-acceptance-criterion mapping is not item-level | High | BLOCKED_SOURCE |
+| TR-G03 | Acceptance criteria lack exact verification method and oracle mapping | High | BLOCKED_SOURCE |
+| TR-G04 | Verification-to-evidence artifact mapping is absent | High | NOT_EVALUATED |
+| TR-G05 | Evidence evaluator, procedure, policy and independence provenance are not linked | High | BLOCKED_AUTHORITY |
+| TR-G06 | Decision approval evidence and accountable authority are unavailable | Critical | BLOCKED_AUTHORITY |
+| TR-G07 | Legacy invariant/test IDs have ambiguous namespaces and no verified item mapping | High | AMBIGUOUS |
+| TR-G08 | Finding remediation, retest and closure evidence chain is incomplete | High | BLOCKED_SOURCE |
+| TR-G09 | IC-03 standalone contract specification is incomplete | Critical | BLOCKED_SOURCE |
+| TR-G10 | IC-04 standalone contract specification is incomplete | Critical | BLOCKED_SOURCE |
+| TR-G11 | Independent reviewer and review scope are not established | High | BLOCKED_AUTHORITY |
+| TR-G12 | Canonical ID migration and definition compatibility policy are not approved | High | BLOCKED_AUTHORITY |
+
+Severity labels are proposed workstream prioritization, not an accepted organizational risk rating.
+
+## 6. Rules for adding clause-level rows
+
+When source artifacts become available, each row must include:
+- stable row ID distinct from the historical source ID;
+- exact source artifact ID, revision, location/line/page/message reference;
+- exact source state and integrity/provenance evidence;
+- exact clause/requirement text or a faithful bounded excerpt;
+- decision ID and exact decision revision;
+- accountable owner and approving authority (or explicit unresolved state);
+- acceptance criterion ID/revision;
+- verification method, test case ID/revision, oracle and expected result;
+- execution status and run evidence;
+- evidence artifact ID/revision and evaluator/procedure/policy;
+- finding/remediation/retest links if applicable;
+- explicit mapping relationship and confidence/rationale.
+
+Do not fabricate clause IDs or exact text from summary paragraphs.
+
+## 7. Current assessment
+
+- Contract-level map: **PARTIAL**, based on summaries.
+- Clause-level traceability: **BLOCKED_SOURCE**.
+- Test/evidence execution traceability: **NOT_EVALUATED**.
+- Decision authority traceability: **BLOCKED_AUTHORITY**.
+- Legacy ID migration: **AMBIGUOUS / BLOCKED**.
+- Independent assurance: **NOT PERFORMED**.
+- WP-A closure readiness: **NOT READY**.
+
+## 8. Next step
+
+Recover source artifacts and populate the matrix from exact records. Until then, use this document as a gap map only, not as evidence that requirements have been satisfied.
