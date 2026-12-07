@@ -90,8 +90,8 @@ A method being listed does not mean it was executed.
 | TR-G06 | Decision approval evidence and accountable authority are unavailable | Critical | BLOCKED_AUTHORITY |
 | TR-G07 | Legacy invariant/test IDs have ambiguous namespaces and no verified item mapping | High | AMBIGUOUS |
 | TR-G08 | Finding remediation, retest and closure evidence chain is incomplete | High | BLOCKED_SOURCE |
-| TR-G09 | IC-03 standalone contract specification is incomplete | Critical | BLOCKED_SOURCE |
-| TR-G10 | IC-04 standalone contract specification is incomplete | Critical | BLOCKED_SOURCE |
+| TR-G09 | IC-03 has a reconstructed draft, but historical source comparison, normative profile decisions, schema, vectors, and approval remain incomplete | Critical | RECONSTRUCTED_DRAFT / BLOCKED_SOURCE |
+| TR-G10 | IC-04 has a reconstructed draft, but historical source comparison, profile/key/trust decisions, schemas, tests, and approval remain incomplete | Critical | RECONSTRUCTED_DRAFT / BLOCKED_SOURCE |
 | TR-G11 | Independent reviewer and review scope are not established | High | BLOCKED_AUTHORITY |
 | TR-G12 | Canonical ID migration and definition compatibility policy are not approved | High | BLOCKED_AUTHORITY |
 
@@ -115,7 +115,11 @@ When source artifacts become available, each row must include:
 
 Do not fabricate clause IDs or exact text from summary paragraphs.
 
-## 7. Reconstructed contract drafts\n\nTwo new working drafts were created from available summaries, explicitly labeled `RECONSTRUCTED_DRAFT`:\n- [IC-03 — Canonical Content & Digest Contract](IC-03-canonical-content-digest.md)\n- [IC-04 — Cryptographic Trust & Authority Contract](IC-04-cryptographic-trust-authority.md)\n\nThese drafts improve standalone specification coverage but do not recover historical source text, resolve governance decisions, or establish approval. Their candidate acceptance criteria are new draft identifiers, not replacements for legacy criteria.\n\n## 8. Current assessment
+## 7. Reconstructed contract drafts\n\nTwo new working drafts were created from available summaries, explicitly labeled `RECONSTRUCTED_DRAFT`:\n- [IC-03 — Canonical Content & Digest Contract](IC-03-canonical-content-digest.md)\n- [IC-04 — Cryptographic Trust & Authority Contract](IC-04-cryptographic-trust-authority.md)\n\nThese drafts improve standalone specification coverage but do not recover historical source text, resolve governance decisions, or establish approval. Their candidate acceptance criteria are new draft identifiers, not replacements for legacy criteria.\n\n## 8. IC-03 / IC-04 cross-contract audit
+
+[IC-03 / IC-04 Cross-Contract Consistency Audit](IC-03-IC-04-cross-contract-audit.md) records 12 temporary findings covering digest-algorithm ownership, byte framing, signature-to-digest binding, profile taxonomy, temporal policy, evidence appraisal boundaries, identity references, operation recovery, migration lineage, outcome ownership, verifier provenance, and source traceability. The audit is a reconstructed design review only; it is not independent review or approval. No finding is closed.
+
+## 9. Current assessment
 
 - Contract-level map: **PARTIAL**, based on summaries.
 - Clause-level traceability: **BLOCKED_SOURCE**.
@@ -125,6 +129,6 @@ Do not fabricate clause IDs or exact text from summary paragraphs.
 - Independent assurance: **NOT PERFORMED**.
 - WP-A closure readiness: **NOT READY**.
 
-## 9. Next step
+## 10. Next step
 
 Recover source artifacts and populate the matrix from exact records. Until then, use this document as a gap map only, not as evidence that requirements have been satisfied.
