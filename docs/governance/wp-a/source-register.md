@@ -48,6 +48,7 @@ These are WP-A working labels, not standardized external statuses.
 | SA-09 | Findings | Temporary finding families and summaries | SUMMARY_ONLY | Original finding records, severity rationale, owner, remediation, and closure evidence unavailable |
 | SA-10 | Approval and authority records | No verified records in inspected material | SOURCE_NOT_AVAILABLE | Approvers, delegated authority, decision scope, and approval evidence not established |
 | SA-11 | Independent review records | No verified records in inspected material | SOURCE_NOT_AVAILABLE | Reviewer, independence basis, review scope, and report not established |\n| SA-12 | IC-03 reconstructed contract draft | New draft derived from Parts 1–4, D-03/D-04 and IC-R2-008 summaries | RECONSTRUCTED_DRAFT | Not historical source; needs source comparison, decisions, schema, vectors, tests, and approval |\n| SA-13 | IC-04 reconstructed contract draft | New draft derived from Parts 5–7, D-05/D-06 and IC-R2-008 summaries | RECONSTRUCTED_DRAFT | Not historical source; needs source comparison, profiles, schemas, tests, review, and approval |\n| SA-14 | IC-03/IC-04 cross-contract consistency audit | New audit comparing current reconstructed drafts with available WP-A contract summaries | RECONSTRUCTED_AUDIT_DRAFT | Assistant-performed design inspection only; not independent review, historical source, test evidence, or approval |
+| SA-15 | IC-03/IC-04 typed interface contract draft | New candidate field groups, typed refs, outcome semantics, security controls and test plan for four interface objects | RECONSTRUCTED_INTERFACE_DRAFT | Derived from reconstructed drafts and summaries; not historical source, schema, approval, implementation, test evidence or independent review |
 
 ### 3.1 Repository inspection evidence
 
@@ -140,3 +141,8 @@ R3 source reconciliation cannot be marked complete until:
 ## 10. Next actionable input
 
 The highest-value next input is an export or file bundle containing the original WP-A parts, decision records, contract clauses, invariant/acceptance/test lists, findings, and approval records. Once available, reconcile it against this register rather than replacing the register from memory.
+
+
+## 11. Typed interface draft checkpoint
+
+[IC-03 / IC-04 Typed Interface Contract Draft](IC-03-IC-04-interface-contracts.md) is registered as SA-15 with state `RECONSTRUCTED_INTERFACE_DRAFT`. Its field groups and local candidate criteria are not schemas or recovered historical requirements. Historical mapping remains BLOCKED_SOURCE; approval and authority remain BLOCKED_AUTHORITY; no tests or independent review are claimed.
