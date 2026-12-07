@@ -386,3 +386,25 @@ The reconstructed IC-03 and IC-04 drafts were compared for ownership boundaries 
 | WP-A | OPEN |
 
 The audit is persisted as a working artifact only. It does not authorize implementation, resolve historical source gaps, approve the contract boundaries, or close WP-A.
+
+
+## 14. IC-03 / IC-04 typed interface draft checkpoint
+
+A new candidate interface artifact was added: [IC-03 / IC-04 Typed Interface Contract Draft](IC-03-IC-04-interface-contracts.md). It defines field groups and typed-reference semantics for `CanonicalContentResult`, `DigestResult`, `SignedStatement` / `SignatureEvidence`, and `CryptographicVerificationResult`, including unknown/failure outcomes, versioning, ownership boundaries, threat analysis, candidate acceptance criteria and a test plan.
+
+| Work item | Status |
+|---|---|
+| Typed interface boundaries and field groups | DRAFTED; not schemas |
+| Typed reference model and no-implicit-latest rules | DRAFTED; not approved |
+| Digest vs signature input framing | Explicitly separated in draft; not byte-validated |
+| Signature-to-digest descriptor binding | Candidate requirement specified; not tested |
+| IC-04 to IC-06 verification/appraisal boundary | Candidate boundary specified; not approved |
+| IC-07 temporal / IC-08 operation / IC-09 migration bindings | Drafted; unresolved details remain |
+| Source register | SA-15 added as RECONSTRUCTED_INTERFACE_DRAFT |
+| Machine-readable schema / golden vectors | NOT CREATED |
+| Tests / fuzzing / fault injection | NOT EXECUTED |
+| Independent review | NOT PERFORMED |
+| IC-03 / IC-04 approval or implementation authorization | NOT ESTABLISHED |
+| WP-A | OPEN — NOT READY FOR CLOSURE |
+
+The new draft does not close any of the 12 temporary audit findings. It does not resolve historical source gaps, approve ownership boundaries, authorize implementation, or satisfy WP-A closure criteria.
