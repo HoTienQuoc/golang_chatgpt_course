@@ -157,3 +157,21 @@ Recover source artifacts and populate the matrix from exact records. Until then,
 | Independent review | NOT PERFORMED |
 
 The interface draft is a design artifact, not evidence that any criterion has been satisfied. It does not close the 12 temporary cross-contract findings or authorize implementation.
+
+
+## 12. IC-03 / IC-04 decision and conflict resolution
+
+[Decision & Conflict Resolution Matrix](IC-03-IC-04-decision-conflict-resolution-matrix.md) maps IC34-XA-F01–F12 against the reconstructed typed-interface draft. It records conceptual coverage, candidate criterion links, unresolved design/governance conflicts and proposed verification packages.
+
+| Dimension | Status |
+|---|---|
+| Finding-to-interface document mapping | ANALYSIS COMPLETED; assistant-performed only |
+| Findings with partial/conceptual draft coverage | 11; not resolved or mitigated |
+| Findings without direct draft resolution | F12; BLOCKED_SOURCE |
+| Findings closed | 0; all remain OPEN |
+| Governance decisions | NOT APPROVED |
+| Tests / evidence execution | NOT EXECUTED |
+| Independent review | NOT PERFORMED |
+| WP-A | OPEN — NOT READY FOR CLOSURE |
+
+The matrix is not a finding-closure record, source reconciliation, approval or implementation authorization.
