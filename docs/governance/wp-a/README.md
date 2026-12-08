@@ -409,3 +409,23 @@ A new candidate interface artifact was added: [IC-03 / IC-04 Typed Interface Con
 | WP-A | OPEN — NOT READY FOR CLOSURE |
 
 The new draft does not close any of the 12 temporary audit findings. It does not resolve historical source gaps, approve ownership boundaries, authorize implementation, or satisfy WP-A closure criteria.
+
+
+## 15. IC-03 / IC-04 decision and conflict matrix checkpoint
+
+Added [IC-03 / IC-04 Decision & Conflict Resolution Matrix](IC-03-IC-04-decision-conflict-resolution-matrix.md), registered as SA-16. It reconciles each of the 12 temporary audit findings against the typed-interface draft, identifies partial conceptual coverage, unresolved conflicts, governance decision topics and proposed verification evidence.
+
+| Work item | Status |
+|---|---|
+| F01–F12 document-to-document mapping | ANALYSIS COMPLETED; assistant-performed only |
+| Findings with partial/conceptual draft coverage | 11; not resolved or mitigated |
+| F12 historical traceability | NO_DIRECT_DRAFT_COVERAGE / BLOCKED_SOURCE |
+| Findings closed | 0; all 12 remain OPEN |
+| Governance decisions / authority | NOT APPROVED / BLOCKED_AUTHORITY |
+| Machine-readable schemas / byte grammars | NOT CREATED |
+| Tests / execution evidence | NOT EXECUTED |
+| Independent review | NOT PERFORMED |
+| Implementation authorization | NOT GRANTED / NOT VERIFIED |
+| WP-A | OPEN — NOT READY FOR CLOSURE |
+
+The matrix does not close audit findings, recover historical source, approve interface ownership, authorize implementation or satisfy WP-A closure criteria.
