@@ -54,6 +54,7 @@ These are WP-A working labels, not standardized external statuses.
 | SA-15 | IC-03/IC-04 typed interface contract draft | New candidate field groups, typed refs, outcome semantics, security controls and test plan for four interface objects | RECONSTRUCTED_INTERFACE_DRAFT | Derived from reconstructed drafts and summaries; not historical source, schema, approval, implementation, test evidence or independent review |
 | SA-16 | IC-03/IC-04 decision and conflict resolution matrix | Document-level mapping of 12 temporary audit findings to typed-interface draft coverage, unresolved conflicts and proposed evidence packages | RECONSTRUCTED_DECISION_MATRIX_DRAFT | Assistant analysis only; not independent review, governance decision, historical source reconciliation, finding closure, test evidence or approval |
 | SA-17 | WP-A governance decision package and unresolved ownership register | Ten provisional decision candidates decomposed from SA-16; includes options, trade-offs, candidate semantic owners, required authority and evidence gates | RECONSTRUCTED_GOVERNANCE_DECISION_PACKAGE_DRAFT | Draft-local IDs WP-A-GD-01–10 only; no owners/approvers appointed, no decisions approved, no source recovery, implementation, tests or independent review |
+| SA-18 | WP-A cross-contract ownership and decision conflict audit | Document comparison of GD-01–10 against reconstructed IC-03/IC-04 and typed-interface drafts; records eight provisional ownership/semantic-boundary findings | RECONSTRUCTED_OWNERSHIP_CONFLICT_AUDIT_DRAFT | Assistant-performed bounded audit only; authoritative IC-01/02/05/06/07/08/09/10 and IC-R2 source clauses unavailable in inspected set; no independent review, approval, tests or finding closure |
 
 ### 3.1 Repository inspection evidence
 
@@ -162,3 +163,8 @@ The highest-value next input is an export or file bundle containing the original
 ## 13. Governance decision package checkpoint
 
 [WP-A Governance Decision Package & Unresolved Ownership Register](governance-decision-package-unresolved-ownership-register.md) is registered as SA-17 with state `RECONSTRUCTED_GOVERNANCE_DECISION_PACKAGE_DRAFT`. It decomposes ten cross-contract decision topics into options, recommendations, trade-offs, candidate semantic ownership, required accountable/approval roles, dependencies and evidence gates. `WP-A-GD-01–10` are provisional draft-local IDs only; no canonical mapping is authorized. All owners and approvers remain unappointed/unverified, all ten decisions remain unapproved, and WP-A remains OPEN.
+
+
+## 14. Cross-contract ownership and conflict audit checkpoint
+
+[WP-A Cross-Contract Ownership & Decision Conflict Audit](cross-contract-ownership-decision-conflict-audit.md) is registered as SA-18 with state `RECONSTRUCTED_OWNERSHIP_CONFLICT_AUDIT_DRAFT`. It compares the ten provisional GD records against reconstructed IC-03/IC-04 and typed-interface documents, recording eight provisional findings `WPA-OWN-F01–F08`. The audit is bounded to the inspected repository artifacts; authoritative IC-01/02/05/06/07/08/09/10 and IC-R2 source clauses were not available in the inspected set. All eight new observations are OPEN, all existing IC34-XA-F01–F12 remain OPEN, owners/approvers are unconfirmed, and no tests or independent review are claimed.
