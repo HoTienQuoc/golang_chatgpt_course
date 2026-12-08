@@ -52,6 +52,7 @@ These are WP-A working labels, not standardized external statuses.
 | SA-13 | IC-04 reconstructed contract draft | New draft derived from Parts 5–7, D-05/D-06 and IC-R2-008 summaries | RECONSTRUCTED_DRAFT | Not historical source; needs source comparison, profiles, schemas, tests, review, and approval |
 | SA-14 | IC-03/IC-04 cross-contract consistency audit | New audit comparing current reconstructed drafts with available WP-A contract summaries | RECONSTRUCTED_AUDIT_DRAFT | Assistant-performed design inspection only; not independent review, historical source, test evidence, or approval |
 | SA-15 | IC-03/IC-04 typed interface contract draft | New candidate field groups, typed refs, outcome semantics, security controls and test plan for four interface objects | RECONSTRUCTED_INTERFACE_DRAFT | Derived from reconstructed drafts and summaries; not historical source, schema, approval, implementation, test evidence or independent review |
+| SA-16 | IC-03/IC-04 decision and conflict resolution matrix | Document-level mapping of 12 temporary audit findings to typed-interface draft coverage, unresolved conflicts and proposed evidence packages | RECONSTRUCTED_DECISION_MATRIX_DRAFT | Assistant analysis only; not independent review, governance decision, historical source reconciliation, finding closure, test evidence or approval |
 
 ### 3.1 Repository inspection evidence
 
