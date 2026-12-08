@@ -449,3 +449,23 @@ Added [WP-A Governance Decision Package & Unresolved Ownership Register](governa
 | WP-A | OPEN — NOT READY FOR CLOSURE |
 
 The new package is an administrative design artifact only. It does not assign owners or approvers, approve candidate decisions, change normative contracts, authorize implementation, close findings, or satisfy WP-A closure criteria.
+
+
+## 17. Cross-contract ownership and decision conflict audit checkpoint
+
+Added [WP-A Cross-Contract Ownership & Decision Conflict Audit](cross-contract-ownership-decision-conflict-audit.md), registered as SA-18. It compares the ten provisional governance decision candidates against the reconstructed IC-03/IC-04 contracts and typed-interface draft. Eight new provisional observations (`WPA-OWN-F01–F08`) identify overlapping digest/profile fields, profile/policy authority, verifier provenance ownership, authorization scope, migration/cutover authority, outcome-field ownership, signed binding grammar and source/authority gaps.
+
+| Work item | Status |
+|---|---|
+| GD-01–10 document crosswalk | COMPLETED; assistant-performed only |
+| New provisional ownership/conflict observations | 8; all OPEN |
+| Authoritative IC-01/02/05/06/07/08/09/10 and IC-R2 source clauses | NOT AVAILABLE IN INSPECTED SET / BLOCKED_SOURCE |
+| Accountable owners / approvers | 0 confirmed / BLOCKED_AUTHORITY |
+| New findings closed | 0 |
+| Existing IC34-XA-F01–F12 | 12 OPEN; 0 closed |
+| Tests / schema validation / model checking | NOT EXECUTED |
+| Independent review | NOT PERFORMED |
+| Implementation authorization | NOT GRANTED / NOT VERIFIED |
+| WP-A | OPEN — NOT READY FOR CLOSURE |
+
+The audit is a bounded document comparison, not an independent review or authoritative contract reconciliation. It does not appoint owners, approve decisions, alter normative contracts, authorize implementation or close findings.
