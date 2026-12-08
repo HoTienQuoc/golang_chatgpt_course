@@ -53,6 +53,7 @@ These are WP-A working labels, not standardized external statuses.
 | SA-14 | IC-03/IC-04 cross-contract consistency audit | New audit comparing current reconstructed drafts with available WP-A contract summaries | RECONSTRUCTED_AUDIT_DRAFT | Assistant-performed design inspection only; not independent review, historical source, test evidence, or approval |
 | SA-15 | IC-03/IC-04 typed interface contract draft | New candidate field groups, typed refs, outcome semantics, security controls and test plan for four interface objects | RECONSTRUCTED_INTERFACE_DRAFT | Derived from reconstructed drafts and summaries; not historical source, schema, approval, implementation, test evidence or independent review |
 | SA-16 | IC-03/IC-04 decision and conflict resolution matrix | Document-level mapping of 12 temporary audit findings to typed-interface draft coverage, unresolved conflicts and proposed evidence packages | RECONSTRUCTED_DECISION_MATRIX_DRAFT | Assistant analysis only; not independent review, governance decision, historical source reconciliation, finding closure, test evidence or approval |
+| SA-17 | WP-A governance decision package and unresolved ownership register | Ten provisional decision candidates decomposed from SA-16; includes options, trade-offs, candidate semantic owners, required authority and evidence gates | RECONSTRUCTED_GOVERNANCE_DECISION_PACKAGE_DRAFT | Draft-local IDs WP-A-GD-01–10 only; no owners/approvers appointed, no decisions approved, no source recovery, implementation, tests or independent review |
 
 ### 3.1 Repository inspection evidence
 
@@ -156,3 +157,8 @@ The highest-value next input is an export or file bundle containing the original
 ## 12. IC-03 / IC-04 decision and conflict matrix
 
 [IC-03 / IC-04 Decision & Conflict Resolution Matrix](IC-03-IC-04-decision-conflict-resolution-matrix.md) is registered as SA-16 with state RECONSTRUCTED_DECISION_MATRIX_DRAFT. It maps the 12 temporary audit findings to draft-interface coverage, candidate IF-AC references, unresolved conflicts and proposed evidence packages. It is assistant-performed document analysis only; all 12 findings remain OPEN, historical traceability remains BLOCKED_SOURCE, approval remains BLOCKED_AUTHORITY, and no tests or independent review are claimed.
+
+
+## 13. Governance decision package checkpoint
+
+[WP-A Governance Decision Package & Unresolved Ownership Register](governance-decision-package-unresolved-ownership-register.md) is registered as SA-17 with state `RECONSTRUCTED_GOVERNANCE_DECISION_PACKAGE_DRAFT`. It decomposes ten cross-contract decision topics into options, recommendations, trade-offs, candidate semantic ownership, required accountable/approval roles, dependencies and evidence gates. `WP-A-GD-01–10` are provisional draft-local IDs only; no canonical mapping is authorized. All owners and approvers remain unappointed/unverified, all ten decisions remain unapproved, and WP-A remains OPEN.
