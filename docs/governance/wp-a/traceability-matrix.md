@@ -175,3 +175,24 @@ The interface draft is a design artifact, not evidence that any criterion has be
 | WP-A | OPEN — NOT READY FOR CLOSURE |
 
 The matrix is not a finding-closure record, source reconciliation, approval or implementation authorization.
+
+
+## 13. Governance decision and ownership traceability checkpoint
+
+[WP-A Governance Decision Package & Unresolved Ownership Register](governance-decision-package-unresolved-ownership-register.md) decomposes ten decision topics into provisional records `WP-A-GD-01–10` and links them to IC34-XA-F01–F12. These are candidate links, not finding resolutions or approved decision mappings.
+
+| Traceability dimension | Status |
+|---|---|
+| Candidate decision records | 10; RECONSTRUCTED_GOVERNANCE_DECISION_PACKAGE_DRAFT |
+| Draft-local ID namespace | WP-A-GD-01–10; provisional, not canonical |
+| Accountable owners | 0 confirmed; BLOCKED_AUTHORITY |
+| Approvers | 0 confirmed; BLOCKED_AUTHORITY |
+| Decision approval | 0 approved |
+| Source recovery / legacy mapping | BLOCKED_SOURCE / AMBIGUOUS |
+| Normative schema / test / implementation mapping | NOT ESTABLISHED |
+| Tests / execution evidence | NOT EXECUTED |
+| Independent review | NOT PERFORMED |
+| IC34-XA-F01–F12 | 12 OPEN; 0 closed |
+| WP-A | OPEN — NOT READY FOR CLOSURE |
+
+The package does not assign people, approve decisions, authorize implementation, close findings or resolve historical traceability gaps.
