@@ -429,3 +429,23 @@ Added [IC-03 / IC-04 Decision & Conflict Resolution Matrix](IC-03-IC-04-decision
 | WP-A | OPEN — NOT READY FOR CLOSURE |
 
 The matrix does not close audit findings, recover historical source, approve interface ownership, authorize implementation or satisfy WP-A closure criteria.
+
+
+## 16. Governance decision package and unresolved ownership checkpoint
+
+Added [WP-A Governance Decision Package & Unresolved Ownership Register](governance-decision-package-unresolved-ownership-register.md), registered as SA-17. It contains ten provisional draft-local decision candidates (`WP-A-GD-01–10`) with options, trade-offs, recommendations, candidate semantic owners, required authority roles, cross-contract dependencies and evidence gates.
+
+| Work item | Status |
+|---|---|
+| Candidate decision records | 10; reconstructed draft only |
+| Draft-local IDs | WP-A-GD-01–10; provisional, not canonical |
+| Accountable owners / approvers | 0 confirmed; BLOCKED_AUTHORITY |
+| Decisions approved | 0 |
+| Historical source / ID mapping | BLOCKED_SOURCE / AMBIGUOUS |
+| Normative schemas / verification criteria | NOT ESTABLISHED |
+| Tests / schema validation / model checking | NOT EXECUTED |
+| Independent review | NOT PERFORMED |
+| IC34-XA-F01–F12 | 12 OPEN; 0 closed |
+| WP-A | OPEN — NOT READY FOR CLOSURE |
+
+The new package is an administrative design artifact only. It does not assign owners or approvers, approve candidate decisions, change normative contracts, authorize implementation, close findings, or satisfy WP-A closure criteria.
