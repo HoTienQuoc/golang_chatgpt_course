@@ -150,3 +150,8 @@ The highest-value next input is an export or file bundle containing the original
 ## 11. Typed interface draft checkpoint
 
 [IC-03 / IC-04 Typed Interface Contract Draft](IC-03-IC-04-interface-contracts.md) is registered as SA-15 with state `RECONSTRUCTED_INTERFACE_DRAFT`. Its field groups and local candidate criteria are not schemas or recovered historical requirements. Historical mapping remains BLOCKED_SOURCE; approval and authority remain BLOCKED_AUTHORITY; no tests or independent review are claimed.
+
+
+## 12. IC-03 / IC-04 decision and conflict matrix
+
+[IC-03 / IC-04 Decision & Conflict Resolution Matrix](IC-03-IC-04-decision-conflict-resolution-matrix.md) is registered as SA-16 with state RECONSTRUCTED_DECISION_MATRIX_DRAFT. It maps the 12 temporary audit findings to draft-interface coverage, candidate IF-AC references, unresolved conflicts and proposed evidence packages. It is assistant-performed document analysis only; all 12 findings remain OPEN, historical traceability remains BLOCKED_SOURCE, approval remains BLOCKED_AUTHORITY, and no tests or independent review are claimed.
