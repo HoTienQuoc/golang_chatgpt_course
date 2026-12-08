@@ -196,3 +196,22 @@ The matrix is not a finding-closure record, source reconciliation, approval or i
 | WP-A | OPEN — NOT READY FOR CLOSURE |
 
 The package does not assign people, approve decisions, authorize implementation, close findings or resolve historical traceability gaps.
+
+
+## 14. Cross-contract ownership and decision conflict audit
+
+[WP-A Cross-Contract Ownership & Decision Conflict Audit](cross-contract-ownership-decision-conflict-audit.md) compares GD-01–10 with the reconstructed IC-03/IC-04 drafts and typed-interface draft. It records eight provisional observations `WPA-OWN-F01–F08` covering digest descriptor/profile ownership, profile vs policy authority, verifier provenance, authorization scope, migration/cutover authority, result-field ownership, signed binding grammar, and missing authoritative sources.
+
+| Traceability dimension | Status |
+|---|---|
+| GD-01–10 crosswalk | Document comparison completed; assistant-performed only |
+| New provisional ownership/conflict observations | 8; WPA-OWN-F01–F08 |
+| Authoritative IC-01/02/05/06/07/08/09/10 and IC-R2 source clauses | Not available in inspected WP-A set; BLOCKED_SOURCE |
+| Accountable owners / approvers | 0 confirmed; BLOCKED_AUTHORITY |
+| New audit findings closed | 0 |
+| Existing IC34-XA-F01–F12 | 12 OPEN; 0 closed |
+| Tests / schema validation / model checking | NOT EXECUTED |
+| Independent review | NOT PERFORMED |
+| WP-A | OPEN — NOT READY FOR CLOSURE |
+
+The eight new observations supplement but do not replace or renumber IC34-XA-F01–F12. No source reconciliation, decision approval, implementation authorization or finding closure is implied.
