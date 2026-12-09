@@ -215,3 +215,25 @@ The package does not assign people, approve decisions, authorize implementation,
 | WP-A | OPEN — NOT READY FOR CLOSURE |
 
 The eight new observations supplement but do not replace or renumber IC34-XA-F01–F12. No source reconciliation, decision approval, implementation authorization or finding closure is implied.
+
+
+## 15. Source recovery checkpoint SA-19
+
+[SA-19 — Repository Source Recovery Checkpoint](source-recovery-checkpoint-SA-19.md) records the bounded repository search performed on 2026-12-09.
+
+| Traceability dimension | Result |
+|---|---|
+| Known WP-A files directly fetched | 5 |
+| Branches returned by branch search | `main` |
+| Targeted file/code search queries with matches | 0 |
+| Historical normative source artifacts recovered | 0 |
+| Approval / delegation records recovered | 0 |
+| Independent review records recovered | 0 |
+| Search-index completeness | NOT ESTABLISHED |
+| Absence outside inspected repository/search scope | NOT ESTABLISHED |
+| Exact clause-to-decision mapping | BLOCKED_SOURCE |
+| Approval / authority traceability | BLOCKED_AUTHORITY |
+| Legacy ID migration | BLOCKED |
+| WP-A | OPEN — NOT READY FOR CLOSURE |
+
+The search log is discovery evidence only. Zero search results do not establish that source artifacts or approvals never existed. No historical IDs were remapped, no candidate decisions were approved, and no findings were closed.
