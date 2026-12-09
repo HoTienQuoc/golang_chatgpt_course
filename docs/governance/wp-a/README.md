@@ -469,3 +469,22 @@ Added [WP-A Cross-Contract Ownership & Decision Conflict Audit](cross-contract-o
 | WP-A | OPEN — NOT READY FOR CLOSURE |
 
 The audit is a bounded document comparison, not an independent review or authoritative contract reconciliation. It does not appoint owners, approve decisions, alter normative contracts, authorize implementation or close findings.
+
+
+## 7. Source recovery checkpoint SA-19
+
+[SA-19 — Repository Source Recovery Checkpoint](source-recovery-checkpoint-SA-19.md) records a bounded repository search on 2026-12-09. Five known WP-A files were fetched, the branch search returned `main`, and the targeted file/code searches returned no matches. No historical source, approval/delegation record, or independent-review record was recovered in this search.
+
+This is not proof that such material does not exist elsewhere. Search-index completeness and absence outside the inspected scope are NOT ESTABLISHED. All legacy IDs remain unchanged; no decision was approved and no finding was closed.
+
+### Current checkpoint after SA-19
+
+- SA-01–SA-19: source and working-artifact register entries maintained; SA-19 is a search log, not a historical source.
+- IC34-XA-F01–F12: 12 OPEN; 0 closed.
+- WPA-OWN-F01–F08: 8 OPEN; 0 closed.
+- WP-A-GD-01–10: 10 candidates; 0 approved.
+- Historical source recovery: BLOCKED / incomplete.
+- Approval and delegation authority: NOT RECOVERED in the inspected search.
+- Independent review: NOT RECOVERED in the inspected search.
+- Tests, schema validation, model checking and cryptographic conformance: NOT EXECUTED.
+- WP-A: OPEN — NOT READY FOR CLOSURE.
