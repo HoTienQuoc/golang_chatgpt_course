@@ -22,7 +22,7 @@ Continue WP-A source recovery and authority reconciliation without converting su
 | GitHub repository Code Search index status | Repository metadata reports `is_code_search_indexed: false` | Code Search index is not available for this repository in the inspected metadata | Zero-result code/file searches are non-probative for source absence; do not use them as evidence that files do not exist |
 | GitHub file/code search | `CONS-DEC-01` | No results returned | Non-probative because repository Code Search is not indexed; no source recovered by this search call |
 | GitHub file/code search | `CONS-DEC` | No results returned | Non-probative because repository Code Search is not indexed; no source recovered by this search call |
-| GitHub file/code search | `IC-R2-001` and `IC-R2` | No results returned | No source recovered; search-index coverage/availability not established |
+| GitHub file/code search | `IC-R2-001` and `IC-R2` | No results returned | Non-probative because repository Code Search is not indexed; no source recovered by this search call |
 | GitHub file/code search | `IC-01`, `IC-01 IC-02 IC-05` | No results returned | Non-probative because repository Code Search is not indexed; no source recovered by this search call |
 | GitHub file/code search | `WP-A-GD` | No results returned | Non-probative because repository Code Search is not indexed; no source recovered by this search call |
 | GitHub file/code search | `approval approver delegated authority` | No results returned | Non-probative because repository Code Search is not indexed; no authority record recovered by this search call |
