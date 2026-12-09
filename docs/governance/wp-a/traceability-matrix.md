@@ -238,3 +238,8 @@ The eight new observations supplement but do not replace or renumber IC34-XA-F01
 | WP-A | OPEN — NOT READY FOR CLOSURE |
 
 The search log is discovery evidence only. Repository Code Search is not indexed, so zero-result searches provide no evidence of absence. The 47 returned commit records are a bounded search result, not a guaranteed complete history or deleted-file audit. No source absence outside the inspected scope is established. No historical IDs were remapped, no candidate decisions were approved, and no findings were closed.
+
+
+## 16. Source recovery checkpoint SA-20
+
+[SA-20 — Repository Source Recovery Checkpoint](source-recovery-checkpoint-SA-20.md) adds current-tree and conversation-context evidence. The recursive `main` tree response was not truncated and contained no path-level original IC-01/02/05–10 contracts, IC-R2-001–008 source bundle, CONS-DEC records, authority register, or independent-review records. Tag matching refs returned an empty array. REST commit-list pagination returned 53 records on page 1 and 0 on page 2; this is distinct from the 47-record commit-search result in SA-19, and SA-20 does not claim all 53 commit diffs were inspected. Targeted prior-conversation retrieval returned summaries, not original source artifacts. Fork enumeration was not completed. These observations do not establish global absence. Clause-level traceability remains BLOCKED_SOURCE; authority traceability remains BLOCKED_AUTHORITY; WP-A remains OPEN — NOT READY FOR CLOSURE.
