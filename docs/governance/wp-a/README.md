@@ -473,9 +473,9 @@ The audit is a bounded document comparison, not an independent review or authori
 
 ## 7. Source recovery checkpoint SA-19
 
-[SA-19 — Repository Source Recovery Checkpoint](source-recovery-checkpoint-SA-19.md) records a bounded repository search on 2026-12-09. Five known WP-A files were fetched, the branch search returned `main`, and the targeted file/code searches returned no matches. The 30 most recent commit records and changed-file lists were also inspected; the changed paths in that bounded set were WP-A governance Markdown only. No historical source, approval/delegation record, or independent-review record was recovered in this search.
+[SA-19 — Repository Source Recovery Checkpoint](source-recovery-checkpoint-SA-19.md) records a bounded repository search on 2026-12-09. Five known WP-A files were fetched; branch pagination returned only `main`; repository metadata reports `is_code_search_indexed: false`, so zero-result file/code searches are non-probative. All 47 commit records returned by repository commit search and their changed-file lists were inspected; those paths comprised Go bootstrap/module files, root README and WP-A governance Markdown. No original IC-01–IC-10 / IC-R2 source bundle or authority register appeared in those returned diffs.
 
-This is not proof that such material does not exist elsewhere. This was not a complete history or deleted-file audit. Search-index completeness and absence outside the inspected scope are NOT ESTABLISHED. All legacy IDs remain unchanged; no decision was approved and no finding was closed.
+This is not proof that such material does not exist elsewhere. This was not a guaranteed complete Git history, deleted-file audit, tag/fork scan or external archive search. Absence outside the inspected scope is NOT ESTABLISHED. All legacy IDs remain unchanged; no decision was approved and no finding was closed.
 
 ### Current checkpoint after SA-19
 
@@ -484,7 +484,7 @@ This is not proof that such material does not exist elsewhere. This was not a co
 - WPA-OWN-F01–F08: 8 OPEN; 0 closed.
 - WP-A-GD-01–10: 10 candidates; 0 approved.
 - Historical source recovery: BLOCKED / incomplete.
-- Approval and delegation authority: NOT RECOVERED in the inspected search.
+- Approval and delegation authority: NOT RECOVERED in the 47 returned commit diffs / inspected WP-A files; other sources remain uninspected.
 - Independent review: NOT RECOVERED in the inspected search.
 - Tests, schema validation, model checking and cryptographic conformance: NOT EXECUTED.
 - WP-A: OPEN — NOT READY FOR CLOSURE.
