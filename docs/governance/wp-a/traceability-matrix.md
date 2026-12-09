@@ -225,8 +225,8 @@ The eight new observations supplement but do not replace or renumber IC34-XA-F01
 |---|---|
 | Known WP-A files directly fetched | 5 |
 | Branches returned by branch search | `main` |
-| Targeted file/code search queries with matches | 0 |
-| Recent commit records inspected | 30; changed-file lists in this bounded set showed WP-A governance Markdown only |
+| Repository Code Search index | NOT INDEXED (`is_code_search_indexed: false`); zero-result queries are NON-PROBATIVE |
+| Recent commit records returned/inspected | 47; changed-file lists showed Go bootstrap/module files, root README and WP-A governance Markdown only |
 | Historical normative source artifacts recovered | 0 |
 | Approval / delegation records recovered | 0 |
 | Independent review records recovered | 0 |
@@ -237,4 +237,4 @@ The eight new observations supplement but do not replace or renumber IC34-XA-F01
 | Legacy ID migration | BLOCKED |
 | WP-A | OPEN — NOT READY FOR CLOSURE |
 
-The search log is discovery evidence only. The 30-commit inspection is not a complete history/deleted-file audit, and zero search results do not establish that source artifacts or approvals never existed. No historical IDs were remapped, no candidate decisions were approved, and no findings were closed.
+The search log is discovery evidence only. Repository Code Search is not indexed, so zero-result searches provide no evidence of absence. The 47 returned commit records are a bounded search result, not a guaranteed complete history or deleted-file audit. No source absence outside the inspected scope is established. No historical IDs were remapped, no candidate decisions were approved, and no findings were closed.
