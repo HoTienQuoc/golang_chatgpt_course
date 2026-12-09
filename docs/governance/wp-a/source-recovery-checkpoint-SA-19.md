@@ -18,15 +18,16 @@ Continue WP-A source recovery and authority reconciliation without converting su
 | Action | Query / target | Observed result | Interpretation |
 |---|---|---|---|
 | Direct file fetch | Current WP-A README, Source Register, Traceability Matrix, governance decision package, ownership audit | All five known files fetched from `main` | Confirms these exact current repository artifacts are accessible |
-| Branch search | Repository `HoTienQuoc/golang_chatgpt_course`, empty branch-name filter, page size 100 | `main` returned | Only branch returned by this search call; not a guarantee about inaccessible refs or external copies |
-| GitHub file/code search | `CONS-DEC-01` | No results returned | No source recovered; search-index coverage/availability not established |
-| GitHub file/code search | `CONS-DEC` | No results returned | No source recovered; search-index coverage/availability not established |
+| Branch search | Repository `HoTienQuoc/golang_chatgpt_course`, empty branch-name filter, page size 100, then continuation cursor | First page returned `main`; continuation returned no further branches | Branch listing pagination was exhausted through this action; no claim about tags, deleted refs, forks, or external copies |
+| GitHub repository Code Search index status | Repository metadata reports `is_code_search_indexed: false` | Code Search index is not available for this repository in the inspected metadata | Zero-result code/file searches are non-probative for source absence; do not use them as evidence that files do not exist |
+| GitHub file/code search | `CONS-DEC-01` | No results returned | Non-probative because repository Code Search is not indexed; no source recovered by this search call |
+| GitHub file/code search | `CONS-DEC` | No results returned | Non-probative because repository Code Search is not indexed; no source recovered by this search call |
 | GitHub file/code search | `IC-R2-001` and `IC-R2` | No results returned | No source recovered; search-index coverage/availability not established |
 | GitHub file/code search | `IC-01`, `IC-01 IC-02 IC-05` | No results returned | No source recovered; search-index coverage/availability not established |
 | GitHub file/code search | `WP-A-GD` | No results returned | No source recovered; search-index coverage/availability not established |
 | GitHub file/code search | `approval approver delegated authority` | No results returned | No authority record recovered; no proof of non-existence |
 | GitHub file/code search | `IC-03 canonical content` | No results returned | Search returned no matches; direct fetch of known reconstructed draft remains available |
-| Commit search and commit-detail inspection | 30 most recent commits returned by repository commit search; commit metadata/diffs fetched for the returned set | The inspected changed-file paths were WP-A governance Markdown documents; no original IC-01–IC-10 / IC-R2 source bundle or approval/delegation register appeared in these 30 commit diffs | Bounded recent-history evidence only; not a complete history, deleted-file audit, tag/fork scan, or proof of non-existence elsewhere |
+| Commit search and commit-detail inspection | Repository commit search returned 47 records (topn 100); commit metadata and changed-file lists were inspected across all 47 returned records | Changed paths comprise Go module/bootstrap files, root README, and WP-A governance Markdown. No original IC-01–IC-10 / IC-R2 source bundle or approval/delegation register appeared in the 47 returned commit diffs | Stronger bounded evidence for the searchable repository commit set, but not proof of complete history, deleted-file state, tags, forks, or non-existence elsewhere |
 
 ## 3. Exact current repository artifacts inspected
 
@@ -60,7 +61,7 @@ No historical clauses, exact decision wording, invariant text, acceptance criter
 This checkpoint is limited to:
 - the repository and branch returned by the connected GitHub tools;
 - the exact paths directly fetched;
-- the results returned by the connected GitHub file/code search;
+- the results returned by the connected GitHub file/code search (repository metadata explicitly says Code Search is not indexed, so zero-result searches are non-probative);
 - the recent commit-search results available in this session.
 
 It does **not** establish that:
@@ -69,7 +70,7 @@ It does **not** establish that:
 - a zero-result search is equivalent to a complete repository-tree enumeration;
 - a missing approval record means approval was never granted.
 
-No full repository-tree snapshot, complete commit-history walk, deleted-file audit, tag/fork scan, external archive search, conversation export search, or local-device search was performed.
+No full repository-tree snapshot, guaranteed complete Git history walk, deleted-file audit, tag listing (no supported tag-list action was available in this session), fork scan, external archive search, conversation export search, or local-device search was performed.
 
 ## 6. Governance and identity safeguards
 
@@ -90,8 +91,10 @@ When supplied, preserve the original bytes, record provenance and digest, compar
 ## 8. Checkpoint conclusion
 
 - New historical source artifacts recovered: **0**.
-- Search queries with returned file matches: **0**.
-- Recent commit records inspected: **30**; the inspected changed-file lists contained WP-A governance Markdown only; this does not establish the complete repository history.
+- GitHub Code Search index: **NOT INDEXED** (`is_code_search_indexed: false`); zero-result file/code queries are **NON-PROBATIVE**.
+- Commit records returned and inspected: **47**; changed-file lists contained Go bootstrap/module files, root README and WP-A governance Markdown; no historical IC/IC-R2 source bundle or authority register appeared in those returned diffs.
+- Branch pagination: **EXHAUSTED**; `main` was the only branch returned.
+- Tags, forks, deleted refs and external archives: **NOT INSPECTED**.
 - Current known WP-A repository files directly fetched: **5**.
 - Branches returned by branch search: **main**.
 - Historical source absence outside inspected scope: **NOT ESTABLISHED**.
