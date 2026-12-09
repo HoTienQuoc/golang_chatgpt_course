@@ -103,3 +103,8 @@ When supplied, preserve the original bytes, record provenance and digest, compar
 - Legacy ID migration: **BLOCKED**.
 - Clause-level traceability: **BLOCKED_SOURCE**.
 - WP-A: **OPEN — NOT READY FOR CLOSURE**.
+
+
+## 9. SA-20 superseding scope note
+
+SA-20 adds a recursive, non-truncated `main` tree enumeration; tag matching refs returned an empty result; and the REST commit-list endpoint returned 53 records on page 1 and 0 on page 2. The 53 REST-list records are a distinct retrieval set from the 47 commit-search records recorded above. SA-20 does not claim all 53 commit diffs were inspected. It also records targeted prior-conversation context retrieval, which returned summaries rather than original WP-A source artifacts. See [SA-20](source-recovery-checkpoint-SA-20.md) for exact scope and limitations. The earlier statement that tag listing was not inspected is superseded by this additional check; the earlier 47-record commit-search observation remains historically accurate for that search operation.
