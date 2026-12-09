@@ -488,3 +488,8 @@ This is not proof that such material does not exist elsewhere. This was not a gu
 - Independent review: NOT RECOVERED in the inspected search.
 - Tests, schema validation, model checking and cryptographic conformance: NOT EXECUTED.
 - WP-A: OPEN — NOT READY FOR CLOSURE.
+
+
+## 16. Source recovery checkpoint SA-20
+
+[SA-20 — Repository Source Recovery Checkpoint](source-recovery-checkpoint-SA-20.md) extends SA-19 with a non-truncated recursive tree enumeration of current `main`, an empty tag-ref result, REST commit-list pagination (53 records on page 1; 0 on page 2), and targeted prior-conversation context retrieval. The 53 REST-list records are distinct from the 47-record commit-search result previously inspected; this checkpoint does not claim that all 53 commit diffs were inspected. The current tree contains no path-level original IC/IC-R2 source bundle or authority/review register. Targeted conversation-context retrieval returned summaries, not original source artifacts. Fork enumeration was not completed because the endpoint was rejected. These are bounded observations only; global absence is not established. WP-A remains OPEN.
