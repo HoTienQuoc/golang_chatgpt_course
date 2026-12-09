@@ -23,10 +23,10 @@ Continue WP-A source recovery and authority reconciliation without converting su
 | GitHub file/code search | `CONS-DEC-01` | No results returned | Non-probative because repository Code Search is not indexed; no source recovered by this search call |
 | GitHub file/code search | `CONS-DEC` | No results returned | Non-probative because repository Code Search is not indexed; no source recovered by this search call |
 | GitHub file/code search | `IC-R2-001` and `IC-R2` | No results returned | No source recovered; search-index coverage/availability not established |
-| GitHub file/code search | `IC-01`, `IC-01 IC-02 IC-05` | No results returned | No source recovered; search-index coverage/availability not established |
-| GitHub file/code search | `WP-A-GD` | No results returned | No source recovered; search-index coverage/availability not established |
-| GitHub file/code search | `approval approver delegated authority` | No results returned | No authority record recovered; no proof of non-existence |
-| GitHub file/code search | `IC-03 canonical content` | No results returned | Search returned no matches; direct fetch of known reconstructed draft remains available |
+| GitHub file/code search | `IC-01`, `IC-01 IC-02 IC-05` | No results returned | Non-probative because repository Code Search is not indexed; no source recovered by this search call |
+| GitHub file/code search | `WP-A-GD` | No results returned | Non-probative because repository Code Search is not indexed; no source recovered by this search call |
+| GitHub file/code search | `approval approver delegated authority` | No results returned | Non-probative because repository Code Search is not indexed; no authority record recovered by this search call |
+| GitHub file/code search | `IC-03 canonical content` | No results returned | Non-probative because repository Code Search is not indexed; direct fetch of known reconstructed draft remains available |
 | Commit search and commit-detail inspection | Repository commit search returned 47 records (topn 100); commit metadata and changed-file lists were inspected across all 47 returned records | Changed paths comprise Go module/bootstrap files, root README, and WP-A governance Markdown. No original IC-01–IC-10 / IC-R2 source bundle or approval/delegation register appeared in the 47 returned commit diffs | Stronger bounded evidence for the searchable repository commit set, but not proof of complete history, deleted-file state, tags, forks, or non-existence elsewhere |
 
 ## 3. Exact current repository artifacts inspected
