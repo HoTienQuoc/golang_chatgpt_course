@@ -26,7 +26,7 @@ Continue WP-A source recovery and authority reconciliation without converting su
 | GitHub file/code search | `WP-A-GD` | No results returned | No source recovered; search-index coverage/availability not established |
 | GitHub file/code search | `approval approver delegated authority` | No results returned | No authority record recovered; no proof of non-existence |
 | GitHub file/code search | `IC-03 canonical content` | No results returned | Search returned no matches; direct fetch of known reconstructed draft remains available |
-| Commit search | Recent repository commits (top 20) | Recent documentation commits returned, including latest inspected checkpoint | Confirms recent repository history is available; does not establish whether historical source artifacts ever existed in other locations |
+| Commit search and commit-detail inspection | 30 most recent commits returned by repository commit search; commit metadata/diffs fetched for the returned set | The inspected changed-file paths were WP-A governance Markdown documents; no original IC-01–IC-10 / IC-R2 source bundle or approval/delegation register appeared in these 30 commit diffs | Bounded recent-history evidence only; not a complete history, deleted-file audit, tag/fork scan, or proof of non-existence elsewhere |
 
 ## 3. Exact current repository artifacts inspected
 
@@ -69,7 +69,7 @@ It does **not** establish that:
 - a zero-result search is equivalent to a complete repository-tree enumeration;
 - a missing approval record means approval was never granted.
 
-No full repository-tree snapshot, external archive search, conversation export search, or local-device search was performed.
+No full repository-tree snapshot, complete commit-history walk, deleted-file audit, tag/fork scan, external archive search, conversation export search, or local-device search was performed.
 
 ## 6. Governance and identity safeguards
 
@@ -91,6 +91,7 @@ When supplied, preserve the original bytes, record provenance and digest, compar
 
 - New historical source artifacts recovered: **0**.
 - Search queries with returned file matches: **0**.
+- Recent commit records inspected: **30**; the inspected changed-file lists contained WP-A governance Markdown only; this does not establish the complete repository history.
 - Current known WP-A repository files directly fetched: **5**.
 - Branches returned by branch search: **main**.
 - Historical source absence outside inspected scope: **NOT ESTABLISHED**.
