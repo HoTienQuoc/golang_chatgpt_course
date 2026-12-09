@@ -473,9 +473,9 @@ The audit is a bounded document comparison, not an independent review or authori
 
 ## 7. Source recovery checkpoint SA-19
 
-[SA-19 — Repository Source Recovery Checkpoint](source-recovery-checkpoint-SA-19.md) records a bounded repository search on 2026-12-09. Five known WP-A files were fetched, the branch search returned `main`, and the targeted file/code searches returned no matches. No historical source, approval/delegation record, or independent-review record was recovered in this search.
+[SA-19 — Repository Source Recovery Checkpoint](source-recovery-checkpoint-SA-19.md) records a bounded repository search on 2026-12-09. Five known WP-A files were fetched, the branch search returned `main`, and the targeted file/code searches returned no matches. The 30 most recent commit records and changed-file lists were also inspected; the changed paths in that bounded set were WP-A governance Markdown only. No historical source, approval/delegation record, or independent-review record was recovered in this search.
 
-This is not proof that such material does not exist elsewhere. Search-index completeness and absence outside the inspected scope are NOT ESTABLISHED. All legacy IDs remain unchanged; no decision was approved and no finding was closed.
+This is not proof that such material does not exist elsewhere. This was not a complete history or deleted-file audit. Search-index completeness and absence outside the inspected scope are NOT ESTABLISHED. All legacy IDs remain unchanged; no decision was approved and no finding was closed.
 
 ### Current checkpoint after SA-19
 
